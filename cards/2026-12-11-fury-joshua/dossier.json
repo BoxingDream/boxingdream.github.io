@@ -4928,7 +4928,7 @@
               },
               "b": {
                 "v": null,
-                "d": "records known for only 3 of 21 opponents",
+                "d": "records known for only 4 of 21 opponents",
                 "n": null
               },
               "bar": null
@@ -4943,7 +4943,7 @@
               },
               "b": {
                 "v": null,
-                "d": "records known for 0 of last 5",
+                "d": "records known for 1 of last 5",
                 "n": null
               },
               "bar": null
@@ -4957,8 +4957,8 @@
                 "n": null
               },
               "b": {
-                "v": "3-0-0",
-                "d": "3 fights",
+                "v": "3-1-0",
+                "d": "4 fights",
                 "n": null
               },
               "bar": null
@@ -6975,11 +6975,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-11-27",
-  "generated_at": "2026-11-27T17:07:58",
+  "data_as_of": "2026-11-28",
+  "generated_at": "2026-11-28T21:21:48",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-27T17:07:58"
+  "published_at": "2026-11-28T21:21:48"
 }
