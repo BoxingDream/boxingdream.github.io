@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-11-28-kessler-joseph",
     "title": "Kessler vs Joseph",
@@ -523,7 +523,10 @@
         "picked_at": "2026-11-26T01:07:08",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Mikkel Kessler by unanimous decision",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-11-27",
