@@ -513,7 +513,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Adam Azim",
+        "fighter_id": 1110331575,
+        "picked_at": "2026-12-02T01:07:22",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -958,7 +963,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Francesca Hennessy",
+        "fighter_id": 2011620312,
+        "picked_at": "2026-12-02T01:07:22",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -1403,7 +1413,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Elliot Whale",
+        "fighter_id": 1749929867,
+        "picked_at": "2026-12-02T01:07:22",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -1848,15 +1863,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Hassan Azim",
+        "fighter_id": 1552299374,
+        "picked_at": "2026-12-02T01:07:22",
+        "basis": "coin_flip"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-11-28",
-  "generated_at": "2026-11-28T20:50:49",
+  "data_as_of": "2026-12-02",
+  "generated_at": "2026-12-02T01:07:23",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-28T20:50:49"
+  "published_at": "2026-12-02T01:07:23"
 }

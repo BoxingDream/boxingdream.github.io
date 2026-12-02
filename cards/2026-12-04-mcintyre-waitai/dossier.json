@@ -455,7 +455,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Max McIntyre",
+        "fighter_id": 987050209,
+        "picked_at": "2026-12-02T01:07:35",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -900,7 +905,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Saskia Elliott",
+        "fighter_id": 1815783355,
+        "picked_at": "2026-12-02T01:07:35",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -1405,7 +1415,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Andrei Mikhailovich",
+        "fighter_id": 1955997885,
+        "picked_at": "2026-12-02T01:07:35",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -1856,7 +1871,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Keanu Naden",
+        "fighter_id": 1785406169,
+        "picked_at": "2026-12-02T01:07:35",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -2301,15 +2321,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Mia Evans",
+        "fighter_id": 1670773978,
+        "picked_at": "2026-12-02T01:07:35",
+        "basis": "coin_flip"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-11-28",
-  "generated_at": "2026-11-28T20:56:30",
+  "data_as_of": "2026-12-02",
+  "generated_at": "2026-12-02T01:07:35",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-28T20:56:30"
+  "published_at": "2026-12-02T01:07:35"
 }
