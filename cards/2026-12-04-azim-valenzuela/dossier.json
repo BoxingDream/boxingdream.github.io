@@ -28,7 +28,7 @@
           "surname": "Azim",
           "short": "Azim",
           "alias": "The Assassin",
-          "nationality": "England",
+          "nationality": "British-Pakistani",
           "record": "15-0-0",
           "record_bar": {
             "ko": 12,
@@ -1873,10 +1873,10 @@
     }
   ],
   "data_as_of": "2026-12-02",
-  "generated_at": "2026-12-02T01:07:23",
+  "generated_at": "2026-12-02T17:07:29",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-02T01:07:23"
+  "published_at": "2026-12-02T17:07:29"
 }
