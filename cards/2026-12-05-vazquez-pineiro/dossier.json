@@ -511,7 +511,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Litzy Vazquez",
+        "fighter_id": 921180287,
+        "picked_at": "2026-12-03T01:08:45",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -1019,7 +1024,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Joshua Pagan",
+        "fighter_id": 1314801380,
+        "picked_at": "2026-12-03T01:08:45",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -1464,15 +1474,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Ashleyann Lozada",
+        "fighter_id": 976147040,
+        "picked_at": "2026-12-03T01:08:45",
+        "basis": "record"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-11-28",
-  "generated_at": "2026-11-28T20:52:13",
+  "data_as_of": "2026-12-03",
+  "generated_at": "2026-12-03T01:08:47",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-28T20:52:13"
+  "published_at": "2026-12-03T01:08:47"
 }

@@ -1606,7 +1606,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Nikita Tszyu",
+        "fighter_id": 1995970806,
+        "picked_at": "2026-12-03T01:08:38",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -2105,7 +2110,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Emiliano Vargas",
+        "fighter_id": 1238967856,
+        "picked_at": "2026-12-03T01:08:38",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -3103,7 +3113,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Marco Romero",
+        "fighter_id": 992680041,
+        "picked_at": "2026-12-03T01:08:38",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -3599,7 +3614,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Thomas O'Toole",
+        "fighter_id": 927325207,
+        "picked_at": "2026-12-03T01:08:38",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -4044,15 +4064,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Luis Nunez",
+        "fighter_id": 989948339,
+        "picked_at": "2026-12-03T01:08:38",
+        "basis": "record"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-11-28",
-  "generated_at": "2026-11-28T21:09:13",
+  "data_as_of": "2026-12-03",
+  "generated_at": "2026-12-03T01:08:42",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-28T21:09:13"
+  "published_at": "2026-12-03T01:08:42"
 }
