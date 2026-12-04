@@ -66,7 +66,7 @@
           "title": "Physical",
           "chips": [
             "Cieślak is 7.6 years older",
-            "Cieślak is 6 cm taller",
+            "Cieślak is 3 cm taller",
             "Cieślak has 12 cm more reach",
             "Same stance"
           ],
@@ -93,9 +93,9 @@
               "type": "pair",
               "label": "Height",
               "a": {
-                "v": "185 cm",
+                "v": "188 cm",
                 "d": null,
-                "n": 185.0
+                "n": 188.0
               },
               "b": {
                 "v": "191 cm",
@@ -103,7 +103,7 @@
                 "n": 191.0
               },
               "bar": {
-                "a": 96.9,
+                "a": 98.4,
                 "b": 100.0
               }
             },
@@ -4073,11 +4073,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-12-03",
-  "generated_at": "2026-12-03T01:08:42",
+  "data_as_of": "2026-12-04",
+  "generated_at": "2026-12-04T17:08:55",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-03T01:08:42"
+  "published_at": "2026-12-04T17:08:55"
 }
