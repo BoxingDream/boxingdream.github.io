@@ -1141,13 +1141,13 @@
           "short": "Hart",
           "alias": "Hard Work",
           "nationality": "United States",
-          "record": "28-3-0",
+          "record": "31-4-0",
           "record_bar": {
-            "ko": 22,
+            "ko": 25,
             "dec": 6,
             "draw": 0,
-            "loss": 3,
-            "total": 31
+            "loss": 4,
+            "total": 35
           },
           "photo": null,
           "initials": "JH"
@@ -1246,7 +1246,7 @@
                 "n": null
               },
               "b": {
-                "v": "2021-12-11",
+                "v": "2026-01-24",
                 "d": null,
                 "n": null
               },
@@ -1261,12 +1261,12 @@
                 "n": 6.9
               },
               "b": {
-                "v": "59.8 months",
+                "v": "10.3 months",
                 "d": null,
-                "n": 59.8
+                "n": 10.3
               },
               "bar": {
-                "a": 11.5,
+                "a": 67.0,
                 "b": 100.0
               }
             },
@@ -1279,13 +1279,13 @@
                 "n": 1
               },
               "b": {
-                "v": "0",
+                "v": "1",
                 "d": null,
-                "n": 0
+                "n": 1
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 100.0
               }
             },
             {
@@ -1297,13 +1297,13 @@
                 "n": 1.33
               },
               "b": {
-                "v": "0.0",
+                "v": "1.0",
                 "d": null,
-                "n": 0.0
+                "n": 1.0
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 75.2
               }
             },
             {
@@ -1315,8 +1315,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "last weight class unknown",
+                "v": "same",
+                "d": null,
                 "n": null
               },
               "bar": null
@@ -1352,24 +1352,24 @@
               "b": {
                 "results": [
                   {
-                    "r": "L",
-                    "ko": false
-                  },
-                  {
                     "r": "W",
-                    "ko": false
-                  },
-                  {
-                    "r": "L",
-                    "ko": false
-                  },
-                  {
-                    "r": "W",
-                    "ko": false
+                    "ko": true
                   },
                   {
                     "r": "W",
                     "ko": true
+                  },
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "L",
+                    "ko": false
                   }
                 ],
                 "d": null
@@ -1391,7 +1391,7 @@
               },
               "b": {
                 "v": null,
-                "d": "records known for only 4 of 31 opponents",
+                "d": "records known for only 4 of 35 opponents",
                 "n": null
               },
               "bar": null
@@ -1406,7 +1406,7 @@
               },
               "b": {
                 "v": null,
-                "d": "records known for 3 of last 5",
+                "d": "records known for 0 of last 5",
                 "n": null
               },
               "bar": null
@@ -1441,13 +1441,13 @@
                 "n": 56.2
               },
               "b": {
-                "v": "79%",
-                "d": "22 of 28 wins",
-                "n": 78.6
+                "v": "81%",
+                "d": "25 of 31 wins",
+                "n": 80.6
               },
               "bar": {
                 "a": 56.2,
-                "b": 78.6
+                "b": 80.6
               }
             },
             {
@@ -1474,7 +1474,7 @@
                 "n": null
               },
               "b": {
-                "v": "0 of 31",
+                "v": "0 of 35",
                 "d": "never stopped",
                 "n": null
               },
@@ -1513,13 +1513,13 @@
                 "n": 10
               },
               "b": {
-                "v": "5",
+                "v": "6",
                 "d": null,
-                "n": 5
+                "n": 6
               },
               "bar": {
                 "a": 100.0,
-                "b": 50.0
+                "b": 60.0
               }
             },
             {
@@ -1550,12 +1550,12 @@
               },
               "b": {
                 "v": "29%",
-                "d": "31 decided fights",
-                "n": 29.0
+                "d": "35 decided fights",
+                "n": 28.6
               },
               "bar": {
                 "a": 47.4,
-                "b": 29.0
+                "b": 28.6
               }
             },
             {
@@ -3155,11 +3155,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-12-02",
-  "generated_at": "2026-12-02T01:08:34",
+  "data_as_of": "2026-12-04",
+  "generated_at": "2026-12-04T01:08:32",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-02T01:08:34"
+  "published_at": "2026-12-04T01:08:32"
 }
