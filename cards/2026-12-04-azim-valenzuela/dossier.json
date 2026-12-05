@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-04-azim-valenzuela",
     "title": "Azim vs Valenzuela",
@@ -519,7 +519,10 @@
         "picked_at": "2026-12-02T01:07:22",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Adam Azim by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -969,7 +972,10 @@
         "picked_at": "2026-12-02T01:07:22",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Francesca Hennessy by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
@@ -1419,7 +1425,10 @@
         "picked_at": "2026-12-02T01:07:22",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Elliot Whale by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 4,
@@ -1869,7 +1878,10 @@
         "picked_at": "2026-12-02T01:07:22",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Hassan Azim by TKO, round 1",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-12-04",
