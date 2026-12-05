@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-04-mckenna-aleksejevs",
     "title": "McKenna vs Aleksejevs",
@@ -556,7 +556,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Aaron McKenna by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -2702,7 +2705,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Vladyslav Sirenko by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 6,
