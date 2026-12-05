@@ -1652,7 +1652,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Zak Chelli by split decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 4,
@@ -2156,7 +2159,10 @@
         "picked_at": "2026-12-02T01:08:31",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Gaetan Ntambwe by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 5,
