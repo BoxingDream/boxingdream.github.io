@@ -28,7 +28,7 @@
           "surname": "Bivol",
           "short": "Bivol",
           "alias": null,
-          "nationality": "Kyrgyzstani-Russian",
+          "nationality": "Soviet Union",
           "record": "25-1-0",
           "record_bar": {
             "ko": 12,
@@ -2079,11 +2079,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-11-28",
-  "generated_at": "2026-11-28T21:36:31",
+  "data_as_of": "2026-12-06",
+  "generated_at": "2026-12-06T17:11:33",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-28T21:36:31"
+  "published_at": "2026-12-06T17:11:33"
 }

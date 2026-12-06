@@ -564,7 +564,10 @@
           "reach": -0.041
         }
       },
-      "result": null
+      "result": {
+        "text": "David Benavidez by TKO, round 3",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -2675,7 +2678,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Vergil Ortiz Jr. by majority decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 6,
