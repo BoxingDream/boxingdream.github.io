@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-05-benavidez-cieslak",
     "title": "Benavidez vs Cieslak",
@@ -1612,7 +1612,10 @@
         "picked_at": "2026-12-03T01:08:38",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Nikita Tszyu by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 4,
@@ -2116,7 +2119,10 @@
         "picked_at": "2026-12-03T01:08:38",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Emiliano Vargas by split decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 5,
@@ -3119,7 +3125,10 @@
         "picked_at": "2026-12-03T01:08:38",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Marco Romero by KO, round 1",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 7,
@@ -3620,7 +3629,10 @@
         "picked_at": "2026-12-03T01:08:38",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Elijah Lorenzo Garcia by TKO, round 5",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 8,
@@ -4070,7 +4082,10 @@
         "picked_at": "2026-12-03T01:08:38",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Luis Nunez by unanimous decision",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-12-04",
