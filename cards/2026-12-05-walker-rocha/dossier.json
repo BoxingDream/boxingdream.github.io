@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-05-walker-rocha",
     "title": "Walker vs Rocha",
@@ -558,7 +558,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Conah Walker by KO, round 2",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
