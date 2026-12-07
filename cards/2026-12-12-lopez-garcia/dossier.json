@@ -23,10 +23,10 @@
       "fighters": [
         {
           "id": 1944767110,
-          "name": "Luis Alberto Lopez",
+          "name": "Luis Alberto López",
           "given": "Luis Alberto",
-          "surname": "Lopez",
-          "short": "Lopez",
+          "surname": "López",
+          "short": "López",
           "alias": "El Venado (\"The Deer\")",
           "nationality": "Mexico",
           "record": "33-3-0",
@@ -964,11 +964,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-11-29",
-  "generated_at": "2026-11-29T01:08:57",
+  "data_as_of": "2026-12-07",
+  "generated_at": "2026-12-07T01:10:27",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-29T01:08:57"
+  "published_at": "2026-12-07T01:10:27"
 }
