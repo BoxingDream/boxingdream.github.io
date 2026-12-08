@@ -1008,7 +1008,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Sam Gilley",
+        "fighter_id": 1689955797,
+        "picked_at": "2026-12-08T01:09:45",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -1507,15 +1512,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Simon Ibekwe",
+        "fighter_id": 1248728815,
+        "picked_at": "2026-12-08T01:09:45",
+        "basis": "coin_flip"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-11-29",
-  "generated_at": "2026-11-29T01:37:34",
+  "data_as_of": "2026-12-08",
+  "generated_at": "2026-12-08T01:09:46",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-29T01:37:34"
+  "published_at": "2026-12-08T01:09:46"
 }
