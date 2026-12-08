@@ -1107,7 +1107,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Andrew Tabiti by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
