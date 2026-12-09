@@ -2069,7 +2069,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Da'Mazion Vanhouter",
+        "fighter_id": 1059805581,
+        "picked_at": "2026-12-09T01:09:19",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -3068,7 +3073,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Igor Adiel Macedo",
+        "fighter_id": 2073393186,
+        "picked_at": "2026-12-09T01:09:19",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -4665,7 +4675,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Reito Tsutsumi",
+        "fighter_id": 1013365,
+        "picked_at": "2026-12-09T01:09:19",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -5171,7 +5186,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Constantino Nanga",
+        "fighter_id": 1339731457,
+        "picked_at": "2026-12-09T01:09:19",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -5616,7 +5636,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Mikie Tallon",
+        "fighter_id": 2058535593,
+        "picked_at": "2026-12-09T01:09:19",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -6061,7 +6086,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Mohammed Alakel",
+        "fighter_id": 999525889,
+        "picked_at": "2026-12-09T01:09:19",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -6526,7 +6556,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Odel Kamara",
+        "fighter_id": 2069776935,
+        "picked_at": "2026-12-09T01:09:19",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -6971,15 +7006,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Roman Fury",
+        "fighter_id": 2004772223,
+        "picked_at": "2026-12-09T01:09:19",
+        "basis": "record"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-11-28",
-  "generated_at": "2026-11-28T21:21:48",
+  "data_as_of": "2026-12-09",
+  "generated_at": "2026-12-09T01:09:24",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-28T21:21:48"
+  "published_at": "2026-12-09T01:09:24"
 }
