@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boxer records: every fighter on our cards · BoxingDream</title>
+<meta name="description" content="Pro records, every fight and our graded picks for 174 boxers on BoxingDream&#39;s cards.">
+<meta property="og:title" content="Boxer records: every fighter on our cards · BoxingDream">
+<meta property="og:description" content="Pro records, every fight and our graded picks for 174 boxers on BoxingDream&#39;s cards.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BoxingDream">
+<link rel="canonical" href="https://boxingdream.com/fighters/"><meta property="og:url" content="https://boxingdream.com/fighters/"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0B0C'/%3E%3Cpath d='M6 50 22 14h10L16 50z' fill='%231FB6FF'/%3E%3Cpath d='M30 50 46 14h10L40 50z' fill='%23FF3B1F'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Big Shoulders Display";font-style:normal;font-weight:700 900;font-display:swap;src:url(../fonts/BigShouldersDisplay-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Big Shoulders Display";font-style:normal;font-weight:700 900;font-display:swap;src:url(../fonts/BigShouldersDisplay-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+:root {
+  /* "Ringwalk": dark broadcast-graphics system. Always dark -- this is a
+     deliberate editorial choice (fight-night energy), not a light/dark
+     adaptive theme, so there is no prefers-color-scheme override here. */
+  --canvas: #0B0B0C; --raised: #141416; --rule: #26262A; --rule2: #3A3A3F;
+  --paper: #F2EEE6; --muted: #8B8880; --lose: #4D4B47; --gold: #E9C46A;
+  /* Boxing's own convention: a blue corner and a red corner. Fighter A
+     (left/first-billed) is always blue, fighter B red -- matching how a
+     broadcast names them, not who's favored. */
+  --side-a: #1FB6FF; --side-b: #FF3B1F;
+  --display: "Big Shoulders Display", "Arial Narrow", "Helvetica Neue Condensed", Impact, sans-serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", Menlo, Consolas, monospace;
+  --lean-deg: -8deg;
+  --gutter: clamp(16px, 4vw, 56px);
+  --block: 1040px;
+}
+* { box-sizing: border-box; }
+html { background: var(--canvas); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--canvas); color: var(--paper);
+  font: 16px/1.5 var(--sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+a { color: inherit; }
+h1, h2, h3 { margin: 0; }
+.wrap { max-width: var(--block); margin: 0 auto; padding: 8px var(--gutter) 72px; }
+
+/* Canvas grain: one fixed SVG-noise layer over everything, never interactive. */
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: 100; pointer-events: none; opacity: .045;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.1 -.2'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
+
+.mono { font-family: var(--mono); font-weight: 500; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.lean { display: inline-block; transform: skewX(var(--lean-deg)); }
+.swatch { display: inline-block; width: 14px; height: 10px; clip-path: polygon(1.4px 0, 100% 0, calc(100% - 1.4px) 100%, 0 100%); vertical-align: 0; }
+.swatch.a { background: var(--side-a); } .swatch.b { background: var(--side-b); } .swatch.gold { background: var(--gold); }
+
+.hero { position: relative; background: var(--canvas); border-bottom: 1px solid var(--rule); overflow: hidden; }
+.hero-in { max-width: var(--block); margin: 0 auto; padding: 40px var(--gutter) 34px; position: relative; z-index: 1; }
+.kicker { display: flex; align-items: center; gap: 12px; color: var(--muted); margin-bottom: 14px; }
+.kicker i { display: inline-block; width: 34px; height: 3px; background: var(--side-b); }
+.hero h1 {
+  font-family: var(--display); font-weight: 900; text-transform: uppercase;
+  font-size: clamp(2.6rem, 10vw, 5.4rem); line-height: .88; letter-spacing: -.005em; text-wrap: balance;
+}
+.preview { background: var(--side-b); color: var(--canvas); padding: 10px 16px; font-size: 14px; text-align: center; font-weight: 700; }
+footer { max-width: var(--block); margin: 56px auto 0; padding: 22px var(--gutter) 64px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); line-height: 1.8; }
+footer p { margin: 0 0 8px; max-width: 70ch; }
+
+.site { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding: 14px var(--gutter); border-bottom: 1px solid var(--rule); background: var(--canvas); position: relative; z-index: 60; }
+.brand { font-family: var(--display); font-weight: 900; font-size: 1.5rem; letter-spacing: .01em; text-decoration: none; text-transform: uppercase; line-height: 1; }
+.brand span { color: var(--side-b); }
+.site nav { display: flex; gap: 6px 22px; flex-wrap: wrap; }
+.site nav a { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; }
+@media (max-width: 480px) { .site nav { gap: 6px 14px; } .site nav a { letter-spacing: .04em; } }
+.site nav a:hover, .site nav a[aria-current] { color: var(--paper); border-bottom-color: var(--side-b); }
+/* Section titles: say what's below, big, before any data starts. */
+.sec-h { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: .9; letter-spacing: -.005em; margin: 0; }
+.sec-sub { color: var(--muted); margin: 10px 0 0; }
+
+/* Pick list: one line per bout (home page and the top of a dossier). */
+.picklines { list-style: none; margin: 0; padding: 0; max-width: 680px; }   /* the pick stays near the fight on wide screens */
+.picklines li { border-bottom: 1px solid var(--rule); }
+.picklines a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 3px 16px; padding: 12px 0; text-decoration: none; }
+.pl-ab { color: var(--paper); font-size: 15px; line-height: 1.35; }
+.pl-ab .v { color: var(--muted); }
+.picklines a:hover .pl-ab { text-decoration: underline; text-underline-offset: 3px; }
+.pl-pk { font-family: var(--display); font-weight: 900; font-size: 1.3rem; line-height: 1; text-transform: uppercase; text-align: right; color: var(--muted); }
+.pl-pk.a { color: var(--side-a); } .pl-pk.b { color: var(--side-b); }
+.pl-tg { grid-column: 2; text-align: right; color: var(--muted); font-size: 10px; letter-spacing: .1em; }
+.pl-tg.hit { color: var(--gold); }
+.legal { max-width: var(--block); margin: 0 auto; padding: 18px var(--gutter) 40px; border-top: 1px solid var(--rule); font: 500 11px/1.8 var(--mono); letter-spacing: .04em; color: var(--muted); }
+.legal p { margin: 0 0 6px; }
+.legal a { color: var(--paper); }
+.wrap h1 { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(2.6rem, 11vw, 5rem); line-height: .88; margin: 28px 0 14px; }
+.list { columns: 3 220px; column-gap: 24px; list-style: none; padding: 0; margin: 20px 0; }
+.list li { break-inside: avoid; padding: 6px 0; border-bottom: 1px solid var(--rule); }
+.list a { color: var(--paper); text-decoration: none; } .list a:hover { text-decoration: underline; }
+.list span { color: var(--muted); font-size: 13px; margin-left: 6px; }
+</style>
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="../">Boxing<span>Dream</span></a>
+  <nav aria-label="Site">
+    <a href="../">Fights</a>
+    <a href="../boxing-this-weekend/">This weekend</a>
+    <a href="../record/">Track record</a>
+    <a href="../how-it-works/">How it works</a>
+  </nav>
+</header>
+<main class="wrap">
+  <h1>Boxer records</h1>
+  <p>Every fighter on our cards whose full pro record we hold: each fight, and how our picks on them have graded.</p>
+  <ul class="list"><li><a href="aaron-mckenna/">Aaron McKenna</a><span class="mono">22-0-0</span></li><li><a href="abraham-perez/">Abraham Perez</a><span class="mono">16-0-0</span></li><li><a href="adam-azim/">Adam Azim</a><span class="mono">16-0-0</span></li><li><a href="albert-gonzalez/">Albert Gonzalez</a><span class="mono">19-0-0</span></li><li><a href="albert-ramirez/">Albert Ramírez</a><span class="mono">23-0-0</span></li><li><a href="alberto-puello/">Alberto Puello</a><span class="mono">25-2-0</span></li><li><a href="alexander-flores/">Alexander Flores</a><span class="mono">21-7-1</span></li><li><a href="alexis-rocha/">Alexis Rocha</a><span class="mono">27-3-1</span></li><li><a href="alycia-baumgardner/">Alycia Baumgardner</a><span class="mono">19-1-0</span></li><li><a href="andrew-tabiti/">Andrew Tabiti</a><span class="mono">23-2-0</span></li><li><a href="anthony-cacace/">Anthony Cacace</a><span class="mono">25-1-0</span></li><li><a href="anthony-joshua/">Anthony Joshua</a><span class="mono">30-4-0</span></li><li><a href="anthony-olascuaga/">Anthony Olascuaga</a><span class="mono">13-1-0</span></li><li><a href="aqib-fiaz/">Aqib Fiaz</a><span class="mono">14-2-0</span></li><li><a href="armando-resendiz/">Armando Reséndiz</a><span class="mono">17-3-0</span></li><li><a href="arthur-biyarslanov/">Arthur Biyarslanov</a><span class="mono">21-0-0</span></li><li><a href="atif-oberlton/">Atif Oberlton</a><span class="mono">18-0-0</span></li><li><a href="bakhodir-jalolov/">Bakhodir Jalolov</a><span class="mono">18-0-0</span></li><li><a href="bakhram-murtazaliev/">Bakhram Murtazaliev</a><span class="mono">23-1-0</span></li><li><a href="bradley-rea/">Bradley Rea</a><span class="mono">23-2-0</span></li><li><a href="brandon-figueroa/">Brandon Figueroa</a><span class="mono">27-2-1</span></li><li><a href="brian-mendoza/">Brian Mendoza</a><span class="mono">23-6-0</span></li><li><a href="brian-norman-jr/">Brian Norman Jr.</a><span class="mono">29-1-0</span></li><li><a href="callum-peters/">Callum Peters</a><span class="mono">10-0-0</span></li><li><a href="callum-smith/">Callum Smith</a><span class="mono">31-2-0</span></li><li><a href="canelo-alvarez/">Canelo Álvarez</a><span class="mono">64-3-2</span></li><li><a href="carl-jammes-martin/">Carl Jammes Martin</a><span class="mono">29-0-0</span></li><li><a href="chantelle-cameron/">Chantelle Cameron</a><span class="mono">23-1-0</span></li><li><a href="charles-martin/">Charles Martin</a><span class="mono">30-6-1</span></li><li><a href="cheavon-clarke/">Cheavon Clarke</a><span class="mono">13-2-0</span></li><li><a href="chris-billam-smith/">Chris Billam-Smith</a><span class="mono">22-3-0</span></li><li><a href="christian-m-billi/">Christian M&#39;billi</a><span class="mono">29-0-1</span></li><li><a href="conah-walker/">Conah Walker</a><span class="mono">19-3-1</span></li><li><a href="cedric-doumbe/">Cédric Doumbé</a><span class="mono">1-0-0</span></li><li><a href="dalton-smith/">Dalton Smith</a><span class="mono">20-0-0</span></li><li><a href="daniel-dubois/">Daniel Dubois</a><span class="mono">24-3-0</span></li><li><a href="darius-fulghum/">Darius Fulghum</a><span class="mono">16-1-1</span></li><li><a href="david-bankole-adeleye/">David Bankole Adeleye</a><span class="mono">15-2-0</span></li><li><a href="david-benavidez/">David Benavidez</a><span class="mono">33-0-0</span></li><li><a href="david-jimenez/">David Jiménez</a><span class="mono">19-1-0</span></li><li><a href="david-picasso/">David Picasso</a><span class="mono">33-2-1</span></li><li><a href="demsey-mckean/">Demsey McKean</a><span class="mono">25-2-0</span></li><li><a href="denzel-bentley/">Denzel Bentley</a><span class="mono">23-3-1</span></li><li><a href="deon-nicholson/">Deon Nicholson</a><span class="mono">23-2-0</span></li><li><a href="deontay-wilder/">Deontay Wilder</a><span class="mono">45-4-1</span></li><li><a href="devin-haney/">Devin Haney</a><span class="mono">33-0-0</span></li><li><a href="diego-pacheco/">Diego Pacheco</a><span class="mono">26-1-0</span></li><li><a href="dmitry-bivol/">Dmitry Bivol</a><span class="mono">25-1-0</span></li><li><a href="edward-vazquez/">Edward Vazquez</a><span class="mono">20-3-0</span></li><li><a href="elif-nur-turhan/">Elif Nur Turhan</a><span class="mono">14-1-0</span></li><li><a href="elijah-lorenzo-garcia/">Elijah Lorenzo Garcia</a><span class="mono">17-2-0</span></li><li><a href="ellie-scotney/">Ellie Scotney</a><span class="mono">12-0-0</span></li><li><a href="emanuel-navarrete/">Emanuel Navarrete</a><span class="mono">40-3-1</span></li><li><a href="emiliano-vargas/">Emiliano Vargas</a><span class="mono">19-0-0</span></li><li><a href="emma-dolan/">Emma Dolan</a><span class="mono">9-2-0</span></li><li><a href="erik-bazinyan/">Erik Bazinyan</a><span class="mono">33-1-1</span></li><li><a href="erislandy-lara/">Erislandy Lara</a><span class="mono">32-3-3</span></li><li><a href="ermal-hadribeaj/">Ermal Hadribeaj</a><span class="mono">23-1-1</span></li><li><a href="ezra-taylor/">Ezra Taylor</a><span class="mono">13-2-0</span></li><li><a href="fabio-wardley/">Fabio Wardley</a><span class="mono">20-2-1</span></li><li><a href="floyd-schofield-jr/">Floyd Schofield Jr.</a><span class="mono">20-0-0</span></li><li><a href="frank-martin/">Frank Martin</a><span class="mono">20-1-1</span></li><li><a href="gabriel-flores-jr/">Gabriel Flores Jr.</a><span class="mono">27-3-0</span></li><li><a href="gavin-gwynne/">Gavin Gwynne</a><span class="mono">19-4-2</span></li><li><a href="george-liddard/">George Liddard</a><span class="mono">15-0-0</span></li><li><a href="giorgio-visioli/">Giorgio Visioli</a><span class="mono">12-0-0</span></li><li><a href="hayato-tsutsumi/">Hayato Tsutsumi</a><span class="mono">9-0-0</span></li><li><a href="irma-garcia/">Irma Garcia</a><span class="mono">27-5-1</span></li><li><a href="ishmael-davis/">Ishmael Davis</a><span class="mono">15-4-0</span></li><li><a href="jack-massey/">Jack Massey</a><span class="mono">23-5-0</span></li><li><a href="jack-rafferty/">Jack Rafferty</a><span class="mono">28-0-1</span></li><li><a href="jacob-bank/">Jacob Bank</a><span class="mono">20-0-0</span></li><li><a href="jahmal-harvey/">Jahmal Harvey</a><span class="mono">2-0-0</span></li><li><a href="jai-opetaia/">Jai Opetaia</a><span class="mono">31-0-0</span></li><li><a href="jaime-munguia/">Jaime Munguía</a><span class="mono">47-2-0</span></li><li><a href="jake-paul/">Jake Paul</a><span class="mono">12-2-0</span></li><li><a href="james-dickens/">James Dickens</a><span class="mono">37-6-0</span></li><li><a href="janibek-alimkhanuly/">Janibek Alimkhanuly</a><span class="mono">17-0-0</span></li><li><a href="jarrell-miller/">Jarrell Miller</a><span class="mono">28-1-2</span></li><li><a href="jeamie-tshikeva/">Jeamie Tshikeva</a><span class="mono">9-3-0</span></li><li><a href="jermell-charlo/">Jermell Charlo</a><span class="mono">35-2-1</span></li><li><a href="jesse-hart/">Jesse Hart</a><span class="mono">31-5-0</span></li><li><a href="jesus-ramos/">Jesus Ramos</a><span class="mono">24-1-0</span></li><li><a href="jevgenijs-aleksejevs/">Jevgenijs Aleksejevs</a><span class="mono">20-1-0</span></li><li><a href="jhon-orobio/">Jhon Orobio</a><span class="mono">20-0-0</span></li><li><a href="jimi-manuwa/">Jimi Manuwa</a><span class="mono">1-0-0</span></li><li><a href="joe-cordina/">Joe Cordina</a><span class="mono">19-1-0</span></li><li><a href="jordan-thompson/">Jordan Thompson</a><span class="mono">15-2-0</span></li><li><a href="josh-padley/">Josh Padley</a><span class="mono">19-1-0</span></li><li><a href="joshua-buatsi/">Joshua Buatsi</a><span class="mono">20-2-0</span></li><li><a href="jose-luis-sanchez/">José Luis Sánchez</a><span class="mono">15-7-2</span></li><li><a href="junaid-bostan/">Junaid Bostan</a><span class="mono">11-1-1</span></li><li><a href="justis-huni/">Justis Huni</a><span class="mono">13-1-0</span></li><li><a href="keith-thurman/">Keith Thurman</a><span class="mono">31-2-0</span></li><li><a href="kenshiro-teraji/">Kenshiro Teraji</a><span class="mono">27-2-0</span></li><li><a href="kirra-ruston/">Kirra Ruston</a><span class="mono">10-0-0</span></li><li><a href="lauren-price/">Lauren Price</a><span class="mono">11-0-0</span></li><li><a href="lee-mcgregor/">Lee McGregor</a><span class="mono">16-4-1</span></li><li><a href="lenar-perez/">Lenar Perez</a><span class="mono">14-0-0</span></li><li><a href="leo-atang/">Leo Atang</a><span class="mono">9-0-0</span></li><li><a href="lerrone-richards/">Lerrone Richards</a><span class="mono">19-2-0</span></li><li><a href="lewis-crocker/">Lewis Crocker</a><span class="mono">22-1-0</span></li><li><a href="liam-paro/">Liam Paro</a><span class="mono">28-1-0</span></li><li><a href="lindolfo-delgado/">Lindolfo Delgado</a><span class="mono">24-0-0</span></li><li><a href="lorenzo-enrique-parra/">Lorenzo Enrique Parra</a><span class="mono">24-1-1</span></li><li><a href="lucas-bahdi/">Lucas Bahdi</a><span class="mono">20-1-0</span></li><li><a href="luis-alberto-lopez/">Luis Alberto López</a><span class="mono">33-3-0</span></li><li><a href="martin-bakole/">Martin Bakole</a><span class="mono">21-2-1</span></li><li><a href="masood-abdulah/">Masood Abdulah</a><span class="mono">14-1-0</span></li><li><a href="mauricio-lara/">Mauricio Lara</a><span class="mono">31-3-2</span></li><li><a href="maxi-hughes/">Maxi Hughes</a><span class="mono">29-10-2</span></li><li><a href="michaela-kotaskova/">Michaela Kotaskova</a><span class="mono">12-1-2</span></li><li><a href="micha-cieslak/">Michał Cieślak</a><span class="mono">28-2-0</span></li><li><a href="michel-soro/">Michel Soro</a><span class="mono">39-4-2</span></li><li><a href="mikaela-mayer/">Mikaela Mayer</a><span class="mono">22-3-0</span></li><li><a href="mikiah-kreps/">Mikiah Kreps</a><span class="mono">11-1-0</span></li><li><a href="mikkel-kessler/">Mikkel Kessler</a><span class="mono">47-3-0</span></li><li><a href="miyo-yoshida/">Miyo Yoshida</a><span class="mono">19-6-0</span></li><li><a href="moussa-gholam/">Moussa Gholam</a><span class="mono">22-1-0</span></li><li><a href="nataly-delgado/">Nataly Delgado</a><span class="mono">21-8-2</span></li><li><a href="nick-ball/">Nick Ball</a><span class="mono">23-1-1</span></li><li><a href="nikita-tszyu/">Nikita Tszyu</a><span class="mono">12-0-1</span></li><li><a href="nikita-zon/">Nikita Zon</a><span class="mono">12-0-1</span></li><li><a href="o-shaquie-foster/">O&#39;Shaquie Foster</a><span class="mono">26-3-0</span></li><li><a href="odel-kamara/">Odel Kamara</a><span class="mono">1-0-0</span></li><li><a href="oliver-zaren/">Oliver Zaren</a><span class="mono">19-1-0</span></li><li><a href="orlando-gonzalez/">Orlando González</a><span class="mono">49-5-1</span></li><li><a href="osleys-iglesias/">Osleys Iglesias</a><span class="mono">16-0-0</span></li><li><a href="owen-cooper/">Owen Cooper</a><span class="mono">12-2-0</span></li><li><a href="rafael-espinoza/">Rafael Espinoza</a><span class="mono">29-0-0</span></li><li><a href="ramla-ali/">Ramla Ali</a><span class="mono">12-2-0</span></li><li><a href="reito-tsutsumi/">Reito Tsutsumi</a><span class="mono">6-0-0</span></li><li><a href="ricardo-sandoval/">Ricardo Sandoval</a><span class="mono">27-3-0</span></li><li><a href="riku-masuda/">Riku Masuda</a><span class="mono">12-1-0</span></li><li><a href="ryan-garner/">Ryan Garner</a><span class="mono">20-0-0</span></li><li><a href="ryan-rozicki/">Ryan Rozicki</a><span class="mono">21-3-1</span></li><li><a href="sam-hickey/">Sam Hickey</a><span class="mono">7-0-0</span></li><li><a href="sebastian-fundora/">Sebastian Fundora</a><span class="mono">25-1-1</span></li><li><a href="seigo-yuri-akui/">Seigo Yuri Akui</a><span class="mono">23-3-1</span></li><li><a href="seiya-tsutsumi/">Seiya Tsutsumi</a><span class="mono">13-1-3</span></li><li><a href="sergio-mendoza/">Sergio Mendoza</a><span class="mono">27-1-0</span></li><li><a href="shane-mosley-jr/">Shane Mosley Jr.</a><span class="mono">22-5-0</span></li><li><a href="shannon-ryan/">Shannon Ryan</a><span class="mono">12-1-0</span></li><li><a href="skye-nicolson/">Skye Nicolson</a><span class="mono">17-1-0</span></li><li><a href="solomon-dacres/">Solomon Dacres</a><span class="mono">10-2-0</span></li><li><a href="stephanie-pineiro/">Stephanie Piñeiro</a><span class="mono">11-1-0</span></li><li><a href="steven-butler/">Steven Butler</a><span class="mono">38-6-1</span></li><li><a href="steven-cairns/">Steven Cairns</a><span class="mono">7-0-0</span></li><li><a href="steven-navarro/">Steven Navarro</a><span class="mono">9-1-0</span></li><li><a href="tarik-zaina/">Tarik Zaina</a><span class="mono">18-3-1</span></li><li><a href="tiara-brown/">Tiara Brown</a><span class="mono">21-0-0</span></li><li><a href="tim-tszyu/">Tim Tszyu</a><span class="mono">28-3-0</span></li><li><a href="tom-schwarz/">Tom Schwarz</a><span class="mono">29-2-0</span></li><li><a href="tomoki-kameda/">Tomoki Kameda</a><span class="mono">42-5-0</span></li><li><a href="tonga-tongotongo/">Tonga Tongotongo</a><span class="mono">9-1-0</span></li><li><a href="tony-yoka/">Tony Yoka</a><span class="mono">16-3-0</span></li><li><a href="tori-ellis-willetts/">Tori-Ellis Willetts</a><span class="mono">7-3-0</span></li><li><a href="troy-coleman/">Troy Coleman</a><span class="mono">15-5-1</span></li><li><a href="tsotne-rogava/">Tsotne Rogava</a><span class="mono">13-1-0</span></li><li><a href="tyson-fury/">Tyson Fury</a><span class="mono">36-2-1</span></li><li><a href="umar-dzambekov/">Umar Dzambekov</a><span class="mono">15-0-0</span></li><li><a href="vadim-tukov/">Vadim Tukov</a><span class="mono">16-0-0</span></li><li><a href="vergil-ortiz-jr/">Vergil Ortiz Jr.</a><span class="mono">25-0-0</span></li><li><a href="victor-pasillas/">Victor Pasillas</a><span class="mono">19-1-0</span></li><li><a href="viddal-riley/">Viddal Riley</a><span class="mono">15-0-0</span></li><li><a href="vladimir-shishkin/">Vladimir Shishkin</a><span class="mono">17-3-0</span></li><li><a href="vladyslav-sirenko/">Vladyslav Sirenko</a><span class="mono">24-1-0</span></li><li><a href="wilkens-mathieu/">Wilkens Mathieu</a><span class="mono">17-0-0</span></li><li><a href="willy-hutchinson/">Willy Hutchinson</a><span class="mono">21-2-0</span></li><li><a href="yankiel-rivera/">Yankiel Rivera</a><span class="mono">8-2-1</span></li><li><a href="zach-parker/">Zach Parker</a><span class="mono">26-3-0</span></li><li><a href="zak-chelli/">Zak Chelli</a><span class="mono">18-3-1</span></li><li><a href="zak-miller/">Zak Miller</a><span class="mono">17-2-0</span></li><li><a href="zelfa-barrett/">Zelfa Barrett</a><span class="mono">36-3-0</span></li></ul>
+</main>
+<div class="legal">
+  <p><b>18+.</b> Picks, stats and odds are for information and entertainment, not betting advice. We take no bets and earn nothing from bookmakers. If gambling stops being fun: 1-800-GAMBLER (US), <a href="https://www.begambleaware.org">BeGambleAware.org</a> (UK).</p>
+  <p>Fight data from Wikipedia and Wikidata (CC BY-SA 4.0). Not affiliated with any promoter, sanctioning body or broadcaster.</p>
+  <p>Spotted an error? Email <!--email_off--><a href="mailto:hello@boxingdream.com">hello@boxingdream.com</a><!--/email_off-->. Corrections are made in the open, never quietly.</p>
+</div>
+<script>
+/* Fight times: every <time class="localtime"> also says when that is for the reader. */
+(function () {
+  var els = document.querySelectorAll('time.localtime');
+  if (!els.length || !window.Intl) return;
+  var f = new Intl.DateTimeFormat(undefined, {weekday: 'short', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'});
+  els.forEach(function (el) {
+    try { el.textContent = 'Your time: ' + f.format(new Date(el.getAttribute('datetime'))); el.hidden = false; } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
