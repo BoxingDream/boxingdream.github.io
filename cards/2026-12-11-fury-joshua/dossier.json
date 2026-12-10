@@ -8,7 +8,9 @@
     "venue": "Principality Stadium",
     "location": "Cardiff, Wales, UK",
     "broadcaster": "Netflix",
-    "status": "final"
+    "status": "final",
+    "main_card_start": "2026-12-12T01:00:00Z",
+    "start_label": "Fury vs Joshua ring walks"
   },
   "statement": "Joshua has stopped 27 of the 30 men he's beaten. Nobody has stopped Fury in 39 fights.",
   "bouts": [
@@ -7015,11 +7017,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-12-09",
-  "generated_at": "2026-12-09T01:09:24",
+  "data_as_of": "2026-12-10",
+  "generated_at": "2026-12-10T18:31:14",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-09T01:09:24"
+  "published_at": "2026-12-10T18:31:14"
 }
