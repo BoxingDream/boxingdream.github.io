@@ -515,7 +515,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Luis Alberto López",
+        "fighter_id": 1944767110,
+        "picked_at": "2026-12-10T01:10:01",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -960,15 +965,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Dominic Valle",
+        "fighter_id": 1806852670,
+        "picked_at": "2026-12-10T01:10:01",
+        "basis": "record"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-12-07",
-  "generated_at": "2026-12-07T01:10:27",
+  "data_as_of": "2026-12-10",
+  "generated_at": "2026-12-10T01:10:02",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-07T01:10:27"
+  "published_at": "2026-12-10T01:10:02"
 }
