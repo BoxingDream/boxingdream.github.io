@@ -341,6 +341,13 @@ main.wrap { padding-top: 24px; }
 .offlist { margin: 56px 0 0; }
 .offlist ul { list-style: none; margin: 12px 0 0; padding: 0; }
 .offlist li { padding: 12px 0; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; line-height: 1.6; }
+.more { max-width: var(--block); margin: 40px auto 0; }
+.more ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.more li a { display: block; background: var(--raised); padding: 14px 16px; text-decoration: none; color: var(--paper); height: 100%; }
+.more li a:hover { outline: 1px solid var(--rule2); }
+.more .when { font: 500 11px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.more .who { display: block; font-family: var(--display); font-weight: 800; font-size: 1.35rem; text-transform: uppercase; margin: 4px 0; }
+.more .pk { font-size: 13px; color: var(--muted); } .more .pk b { color: var(--gold); font-weight: 600; }
 .offlist li b { color: var(--paper); font-weight: 600; }
 </style>
 </head>
@@ -975,6 +982,14 @@ main.wrap { padding-top: 24px; }
 
 </section>
 
+
+<!--more-fights--><section class="more" aria-labelledby="more-title">
+  <h2 id="more-title" class="sec-h">Other fights this week</h2>
+  <ul>    <li><a href="../2026-11-28-kessler-joseph/"><span class="when">Sat 28 Nov</span>
+      <span class="who">Kessler vs Joseph</span>
+      <span class="pk">Mikkel Kessler by unanimous decision</span></a></li>
+</ul>
+</section><!--/more-fights-->
 
 <footer>
   <p><strong>How to read it.</strong> Bars show size, not who is better: each is drawn against 100% for rates, or against the larger of the two fighters for counts. Form: a solid pip is a win, an outlined pip is a loss, grey is a draw, and a red bar under a win means it ended inside the distance. A dash means the sample is too small to show or the record is incomplete, and the reason is printed under it. World title fights count the four major bodies: WBA, WBC, IBF and WBO.</p>
