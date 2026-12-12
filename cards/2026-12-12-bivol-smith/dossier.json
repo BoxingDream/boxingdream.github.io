@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-12-bivol-smith",
     "title": "Bivol vs Smith",
@@ -567,7 +567,10 @@
           "reach": -0.052
         }
       },
-      "result": null
+      "result": {
+        "text": "Dmitry Bivol by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -1076,7 +1079,10 @@
         "picked_at": "2026-12-10T01:09:45",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Sharabutdin Ataev by TKO, round 12",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
@@ -1587,7 +1593,10 @@
         "picked_at": "2026-12-10T01:09:45",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Bakhram Murtazaliev by TKO, round 5",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 4,
