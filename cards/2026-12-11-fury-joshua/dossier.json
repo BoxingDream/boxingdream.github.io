@@ -555,7 +555,10 @@
         "fighter_id": 2036096496,
         "picked_at": "2026-10-19T03:07:28"
       },
-      "result": null
+      "result": {
+        "text": "Anthony Joshua by majority decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -2631,7 +2634,10 @@
           "reach": 0.022
         }
       },
-      "result": null
+      "result": {
+        "text": "Martin Bakole by TKO, round 3",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 6,
