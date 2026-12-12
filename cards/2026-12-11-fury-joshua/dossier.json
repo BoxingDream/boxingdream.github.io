@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-11-fury-joshua",
     "title": "Fury vs Joshua",
@@ -3632,7 +3632,10 @@
           "reach": 0.036
         }
       },
-      "result": null
+      "result": {
+        "text": "Joe Cordina by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 8,
