@@ -2080,7 +2080,10 @@
         "picked_at": "2026-12-09T01:09:19",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Michael Essomba by decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 5,
@@ -3087,7 +3090,10 @@
         "picked_at": "2026-12-09T01:09:19",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Moses Jolly by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 7,
@@ -4185,7 +4191,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Hayato Tsutsumi by split decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 9,
@@ -4692,7 +4701,10 @@
         "picked_at": "2026-12-09T01:09:19",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Reito Tsutsumi by TKO, round 1",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 10,
@@ -5203,7 +5215,10 @@
         "picked_at": "2026-12-09T01:09:19",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Constantino Nanga by decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 11,
@@ -5653,7 +5668,10 @@
         "picked_at": "2026-12-09T01:09:19",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Mikie Tallon by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 12,
@@ -6103,7 +6121,10 @@
         "picked_at": "2026-12-09T01:09:19",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Mohammed Alakel by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 13,
@@ -6573,7 +6594,10 @@
         "picked_at": "2026-12-09T01:09:19",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Odel Kamara by decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 14,
@@ -7023,7 +7047,10 @@
         "picked_at": "2026-12-09T01:09:19",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Roman Fury by unanimous decision",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-12-10",
