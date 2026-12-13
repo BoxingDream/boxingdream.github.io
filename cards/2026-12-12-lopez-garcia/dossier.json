@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-12-lopez-garcia",
     "title": "Lopez vs Garcia",
@@ -521,7 +521,13 @@
         "picked_at": "2026-12-10T01:10:01",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Did not take place",
+        "verdict": "void",
+        "reason": "Luis Alberto López withdrew with an injured bicep (reported 8 December 2026); Hebert Conceição headlined instead.",
+        "source": "https://www.boxingscene.com/articles/luis-alberto-lopez-dominic-valle-off-saturday-proboxtv-card",
+        "at": "2026-12-13T02:14:55"
+      }
     },
     {
       "order": 2,
@@ -971,7 +977,13 @@
         "picked_at": "2026-12-10T01:10:01",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Did not take place",
+        "verdict": "void",
+        "reason": "Dominic Valle withdrew with the flu (reported 8 December 2026).",
+        "source": "https://www.boxingscene.com/articles/luis-alberto-lopez-dominic-valle-off-saturday-proboxtv-card",
+        "at": "2026-12-13T02:15:06"
+      }
     }
   ],
   "data_as_of": "2026-12-10",
