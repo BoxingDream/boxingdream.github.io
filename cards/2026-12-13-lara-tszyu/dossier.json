@@ -2039,7 +2039,10 @@
         "picked_at": "2026-12-11T01:10:11",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Kirra Ruston by TKO, round 3",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 5,
@@ -3053,7 +3056,10 @@
         "picked_at": "2026-12-11T01:10:11",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Callum Peters by KO, round 1",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 7,
@@ -3503,7 +3509,10 @@
         "picked_at": "2026-12-11T01:10:11",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Hassan Hamdan by TKO",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 8,
@@ -3953,7 +3962,10 @@
         "picked_at": "2026-12-11T01:10:11",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Koen Mazoudier by unanimous decision",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-12-11",
