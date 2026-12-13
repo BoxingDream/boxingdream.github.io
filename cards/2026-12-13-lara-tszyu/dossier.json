@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-13-lara-tszyu",
     "title": "Lara vs Tszyu",
@@ -562,7 +562,10 @@
           "reach": 0.045
         }
       },
-      "result": null
+      "result": {
+        "text": "Erislandy Lara by KO, round 10",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -1012,7 +1015,10 @@
         "picked_at": "2026-12-11T01:10:11",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Liam Wilson by TKO, round 2",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
@@ -1526,7 +1532,10 @@
         "picked_at": "2026-12-11T01:10:11",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Jermell Charlo by KO",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 4,
