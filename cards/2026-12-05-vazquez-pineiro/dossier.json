@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-05-vazquez-pineiro",
     "title": "Vazquez vs Pineiro",
@@ -517,7 +517,10 @@
         "picked_at": "2026-12-03T01:08:45",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Stephanie Piñeiro by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -1030,7 +1033,10 @@
         "picked_at": "2026-12-03T01:08:45",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Joshua Pagan by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
@@ -1480,7 +1486,10 @@
         "picked_at": "2026-12-03T01:08:45",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Ashleyann Lozada by unanimous decision",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-12-03",

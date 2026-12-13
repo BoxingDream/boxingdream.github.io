@@ -1461,7 +1461,10 @@
         "picked_at": "2026-12-03T01:08:47",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "William Crolla by TKO, round 2",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-12-03",
