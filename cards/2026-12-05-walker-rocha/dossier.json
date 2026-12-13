@@ -1011,7 +1011,10 @@
         "picked_at": "2026-12-03T01:08:47",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Tiah Mai Ayton by TKO, round 10",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
