@@ -2552,7 +2552,13 @@
         "picked_at": "2026-12-11T01:10:11",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Did not take place",
+        "verdict": "void",
+        "reason": "Demsey McKean did not fight Shokran Parwani: he fought Lasher Kurun instead on the Dec 13 Gold Coast card",
+        "source": "https://www.boxing247.com/boxing-news/live-boxing-results-tonight-tszyu-vs-lara-charlo-vs-jarvis/311828",
+        "at": "2026-12-15T03:49:35"
+      }
     },
     {
       "order": 6,
