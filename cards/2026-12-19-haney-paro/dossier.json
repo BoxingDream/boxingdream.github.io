@@ -67,7 +67,7 @@
           "chips": [
             "Paro is 2.6 years older",
             "Paro is 1 cm taller",
-            "Haney has 3 cm more reach",
+            "Same reach",
             "Orthodox vs southpaw"
           ],
           "rows": [
@@ -111,9 +111,9 @@
               "type": "pair",
               "label": "Reach",
               "a": {
-                "v": "183 cm",
+                "v": "180 cm",
                 "d": null,
-                "n": 183.0
+                "n": 180.0
               },
               "b": {
                 "v": "180 cm",
@@ -122,7 +122,7 @@
               },
               "bar": {
                 "a": 100.0,
-                "b": 98.4
+                "b": 100.0
               }
             },
             {
@@ -1576,11 +1576,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-11-28",
-  "generated_at": "2026-11-28T22:33:26",
+  "data_as_of": "2026-12-15",
+  "generated_at": "2026-12-15T04:27:04",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-28T22:33:26"
+  "published_at": "2026-12-15T04:27:04"
 }
