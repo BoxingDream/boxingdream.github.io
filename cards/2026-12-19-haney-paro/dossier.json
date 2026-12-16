@@ -66,7 +66,7 @@
           "title": "Physical",
           "chips": [
             "Paro is 2.6 years older",
-            "Paro is 1 cm taller",
+            "Haney is 1 cm taller",
             "Same reach",
             "Orthodox vs southpaw"
           ],
@@ -93,9 +93,9 @@
               "type": "pair",
               "label": "Height",
               "a": {
-                "v": "173 cm",
+                "v": "175 cm",
                 "d": null,
-                "n": 173.0
+                "n": 175.0
               },
               "b": {
                 "v": "174 cm",
@@ -103,8 +103,8 @@
                 "n": 174.0
               },
               "bar": {
-                "a": 99.4,
-                "b": 100.0
+                "a": 100.0,
+                "b": 99.4
               }
             },
             {
@@ -1576,11 +1576,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-12-15",
-  "generated_at": "2026-12-15T04:27:04",
+  "data_as_of": "2026-12-16",
+  "generated_at": "2026-12-16T19:30:01",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-15T04:27:04"
+  "published_at": "2026-12-16T19:30:01"
 }
