@@ -11,7 +11,7 @@
     "promoter": "Matchroom Boxing",
     "status": "final"
   },
-  "statement": "Yoka has a 10 cm reach advantage over Miller.",
+  "statement": "Miller has lost once in 31 fights. Yoka won Olympic gold at Rio 2016.",
   "bouts": [
     {
       "order": 1,
@@ -566,11 +566,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-11-29",
-  "generated_at": "2026-11-29T01:51:59",
+  "data_as_of": "2026-12-16",
+  "generated_at": "2026-12-16T19:32:35",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-29T01:51:59"
+  "published_at": "2026-12-16T19:32:35"
 }
