@@ -701,8 +701,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "2026-05-29",
+                "d": null,
                 "n": null
               },
               "bar": null
@@ -716,11 +716,14 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "6.7 months",
+                "d": null,
+                "n": 6.7
               },
-              "bar": null
+              "bar": {
+                "a": 0.0,
+                "b": 100.0
+              }
             },
             {
               "type": "pair",
@@ -731,11 +734,14 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "1",
+                "d": null,
+                "n": 1
               },
-              "bar": null
+              "bar": {
+                "a": 0.0,
+                "b": 100.0
+              }
             },
             {
               "type": "pair",
@@ -746,11 +752,14 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "1.7",
+                "d": null,
+                "n": 1.67
               },
-              "bar": null
+              "bar": {
+                "a": 0.0,
+                "b": 100.0
+              }
             },
             {
               "type": "pair",
@@ -762,7 +771,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "last weight class unknown",
                 "n": null
               },
               "bar": null
@@ -775,8 +784,29 @@
                 "d": "data incomplete"
               },
               "b": {
-                "results": [],
-                "d": "data incomplete"
+                "results": [
+                  {
+                    "r": "W",
+                    "ko": false
+                  },
+                  {
+                    "r": "W",
+                    "ko": false
+                  },
+                  {
+                    "r": "L",
+                    "ko": false
+                  },
+                  {
+                    "r": "W",
+                    "ko": false
+                  },
+                  {
+                    "r": "L",
+                    "ko": false
+                  }
+                ],
+                "d": null
               }
             }
           ]
@@ -795,7 +825,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "records known for only 4 of 25 opponents",
                 "n": null
               },
               "bar": null
@@ -810,7 +840,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "records known for 1 of last 5",
                 "n": null
               },
               "bar": null
@@ -824,8 +854,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "2-1-0",
+                "d": "4 fights",
                 "n": null
               },
               "bar": null
@@ -845,11 +875,14 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "33%",
+                "d": "7 of 21 wins",
+                "n": 33.3
               },
-              "bar": null
+              "bar": {
+                "a": 0.0,
+                "b": 33.3
+              }
             },
             {
               "type": "pair",
@@ -861,7 +894,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "only 2 wins over rated winners",
                 "n": null
               },
               "bar": null
@@ -875,8 +908,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "1 of 25",
+                "d": "16 fights ago",
                 "n": null
               },
               "bar": null
@@ -896,11 +929,14 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "Round 12",
+                "d": null,
+                "n": 12
               },
-              "bar": null
+              "bar": {
+                "a": 0.0,
+                "b": 100.0
+              }
             },
             {
               "type": "pair",
@@ -911,11 +947,14 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "12",
+                "d": null,
+                "n": 12
               },
-              "bar": null
+              "bar": {
+                "a": 0.0,
+                "b": 100.0
+              }
             },
             {
               "type": "pair",
@@ -926,11 +965,14 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "6",
+                "d": null,
+                "n": 6
               },
-              "bar": null
+              "bar": {
+                "a": 0.0,
+                "b": 100.0
+              }
             },
             {
               "type": "pair",
@@ -941,11 +983,14 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "67%",
+                "d": "24 decided fights",
+                "n": 66.7
               },
-              "bar": null
+              "bar": {
+                "a": 0.0,
+                "b": 66.7
+              }
             },
             {
               "type": "pair",
@@ -956,11 +1001,14 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "4",
+                "d": null,
+                "n": 4
               },
-              "bar": null
+              "bar": {
+                "a": 0.0,
+                "b": 100.0
+              }
             }
           ]
         },
@@ -977,8 +1025,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "1-0-0",
+                "d": "7 opponents with known stance",
                 "n": null
               },
               "bar": null
@@ -1276,7 +1324,7 @@
               },
               "b": {
                 "v": null,
-                "d": "records known for only 9 of 28 opponents",
+                "d": "records known for only 8 of 28 opponents",
                 "n": null
               },
               "bar": null
@@ -1291,7 +1339,7 @@
               },
               "b": {
                 "v": null,
-                "d": "records known for 3 of last 5",
+                "d": "records known for 2 of last 5",
                 "n": null
               },
               "bar": null
@@ -1305,8 +1353,8 @@
                 "n": null
               },
               "b": {
-                "v": "4-5-0",
-                "d": "9 fights",
+                "v": "3-5-0",
+                "d": "8 fights",
                 "n": null
               },
               "bar": null
@@ -1344,13 +1392,13 @@
                 "n": null
               },
               "b": {
-                "v": "75%",
-                "d": "3 of 4 wins",
-                "n": 75.0
+                "v": "67%",
+                "d": "2 of 3 wins",
+                "n": 66.7
               },
               "bar": {
                 "a": 0.0,
-                "b": 75.0
+                "b": 66.7
               }
             },
             {
@@ -1969,10 +2017,10 @@
     }
   ],
   "data_as_of": "2026-12-17",
-  "generated_at": "2026-12-17T15:36:44",
+  "generated_at": "2026-12-17T17:09:42",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-17T15:36:44"
+  "published_at": "2026-12-17T17:09:42"
 }

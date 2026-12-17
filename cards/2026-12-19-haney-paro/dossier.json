@@ -2084,7 +2084,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Delante Johnson",
+        "fighter_id": 1090533591,
+        "picked_at": "2026-12-17T17:09:17",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -2535,7 +2540,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Paulo Aokuso",
+        "fighter_id": 1930607884,
+        "picked_at": "2026-12-17T17:09:17",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -2980,7 +2990,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Benjamin Johnson",
+        "fighter_id": 995661013,
+        "picked_at": "2026-12-17T17:09:17",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -3479,7 +3494,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Julius Ballo",
+        "fighter_id": 1382887825,
+        "picked_at": "2026-12-17T17:09:17",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -3924,15 +3944,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Jordan Roach",
+        "fighter_id": 906364362,
+        "picked_at": "2026-12-17T17:09:17",
+        "basis": "record"
+      },
       "result": null
     }
   ],
   "data_as_of": "2026-12-17",
-  "generated_at": "2026-12-17T15:45:13",
+  "generated_at": "2026-12-17T17:09:21",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-17T15:45:13"
+  "published_at": "2026-12-17T17:09:21"
 }

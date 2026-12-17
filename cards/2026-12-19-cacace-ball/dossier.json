@@ -2943,7 +2943,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Adam Olaniyan",
+        "fighter_id": 1051281643,
+        "picked_at": "2026-12-17T17:08:39",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -3439,7 +3444,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Reese Lynch",
+        "fighter_id": 984473,
+        "picked_at": "2026-12-17T17:08:39",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -3884,7 +3894,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Machlan Arthur",
+        "fighter_id": 1581139211,
+        "picked_at": "2026-12-17T17:08:39",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -4329,7 +4344,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Teo Alin",
+        "fighter_id": 1257801703,
+        "picked_at": "2026-12-17T17:08:39",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -4774,15 +4794,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Kyle Smith",
+        "fighter_id": 1031165313,
+        "picked_at": "2026-12-17T17:08:39",
+        "basis": "coin_flip"
+      },
       "result": null
     }
   ],
   "data_as_of": "2026-12-17",
-  "generated_at": "2026-12-17T15:39:12",
+  "generated_at": "2026-12-17T17:08:41",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-17T15:39:12"
+  "published_at": "2026-12-17T17:08:41"
 }
