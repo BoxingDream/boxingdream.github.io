@@ -2551,7 +2551,7 @@
     {
       "order": 6,
       "main_event": false,
-      "weight_class": "",
+      "weight_class": "Lightweight",
       "scheduled_rounds": 8,
       "title": null,
       "blocked": true,
@@ -2576,20 +2576,20 @@
           "initials": "JH"
         },
         {
-          "id": 1307622510,
+          "id": 984232900,
           "name": "Craig Morgan",
           "given": "Craig",
           "surname": "Morgan",
           "short": "Morgan",
           "alias": null,
-          "nationality": null,
-          "record": "Record not found yet",
+          "nationality": "United Kingdom",
+          "record": "15-1-1",
           "record_bar": {
             "ko": 0,
-            "dec": 0,
-            "draw": 0,
-            "loss": 0,
-            "total": 0
+            "dec": 15,
+            "draw": 1,
+            "loss": 1,
+            "total": 17
           },
           "photo": null,
           "initials": "CM"
@@ -2682,7 +2682,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "no completed fights",
                 "n": null
               },
               "bar": null
@@ -2697,7 +2697,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "no completed fights",
                 "n": null
               },
               "bar": {
@@ -2715,7 +2715,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "no completed fights",
                 "n": null
               },
               "bar": {
@@ -2733,7 +2733,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "no completed fights",
                 "n": null
               },
               "bar": {
@@ -2751,7 +2751,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "no completed fights",
                 "n": null
               },
               "bar": null
@@ -7282,10 +7282,10 @@
     }
   ],
   "data_as_of": "2026-12-17",
-  "generated_at": "2026-12-17T15:43:32",
+  "generated_at": "2026-12-17T15:48:05",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-17T15:43:32"
+  "published_at": "2026-12-17T15:48:05"
 }
