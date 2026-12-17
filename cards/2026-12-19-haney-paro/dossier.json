@@ -348,7 +348,7 @@
               "type": "pair",
               "label": "KO/TKO rate",
               "a": {
-                "v": "46%",
+                "v": "45%",
                 "d": "15 of 33 wins",
                 "n": 45.5
               },
@@ -1587,10 +1587,10 @@
     }
   ],
   "data_as_of": "2026-12-17",
-  "generated_at": "2026-12-17T01:08:04",
+  "generated_at": "2026-12-17T06:01:32",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-17T01:08:04"
+  "published_at": "2026-12-17T06:01:32"
 }
