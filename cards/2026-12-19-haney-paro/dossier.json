@@ -1108,14 +1108,14 @@
           "surname": "Hogan",
           "short": "Hogan",
           "alias": null,
-          "nationality": null,
-          "record": "Record not found yet",
+          "nationality": "United States",
+          "record": "22-0-0",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
+            "ko": 17,
+            "dec": 5,
             "draw": 0,
             "loss": 0,
-            "total": 0
+            "total": 22
           },
           "photo": null,
           "initials": "FH"
@@ -3929,10 +3929,10 @@
     }
   ],
   "data_as_of": "2026-12-17",
-  "generated_at": "2026-12-17T15:38:06",
+  "generated_at": "2026-12-17T15:45:13",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-17T15:38:06"
+  "published_at": "2026-12-17T15:45:13"
 }
