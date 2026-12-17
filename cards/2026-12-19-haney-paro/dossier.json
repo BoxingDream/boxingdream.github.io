@@ -1066,7 +1066,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Brian Norman Jr.",
+        "fighter_id": 1718041370,
+        "picked_at": "2026-12-17T01:08:02",
+        "basis": "market"
+      },
       "result": null
     },
     {
@@ -1572,15 +1577,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Jesus Ramos",
+        "fighter_id": 2028285043,
+        "picked_at": "2026-12-17T01:08:02",
+        "basis": "coin_flip"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-12-16",
-  "generated_at": "2026-12-16T19:30:01",
+  "data_as_of": "2026-12-17",
+  "generated_at": "2026-12-17T01:08:04",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-16T19:30:01"
+  "published_at": "2026-12-17T01:08:04"
 }

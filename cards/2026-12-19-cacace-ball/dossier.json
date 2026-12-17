@@ -1551,7 +1551,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Henry Turner",
+        "fighter_id": 1594446403,
+        "picked_at": "2026-12-17T01:07:47",
+        "basis": "market"
+      },
       "result": null
     },
     {
@@ -2038,7 +2043,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Steven Cairns",
+        "fighter_id": 983175,
+        "picked_at": "2026-12-17T01:07:47",
+        "basis": "market"
+      },
       "result": null
     },
     {
@@ -2483,15 +2493,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Eoghan Lavin",
+        "fighter_id": 2092979865,
+        "picked_at": "2026-12-17T01:07:47",
+        "basis": "coin_flip"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-11-28",
-  "generated_at": "2026-11-28T22:19:44",
+  "data_as_of": "2026-12-16",
+  "generated_at": "2026-12-17T01:07:49",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-28T22:19:44"
+  "published_at": "2026-12-17T01:07:49"
 }
