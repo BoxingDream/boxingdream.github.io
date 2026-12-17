@@ -11,7 +11,7 @@
     "promoter": "Queensberry Promotions",
     "status": "final"
   },
-  "statement": "Cacace is 8 years older than Ball, the biggest age gap on the card.",
+  "statement": "Cacace is 8 years older than Ball.",
   "bouts": [
     {
       "order": 1,
@@ -2503,10 +2503,10 @@
     }
   ],
   "data_as_of": "2026-12-16",
-  "generated_at": "2026-12-17T06:01:45",
+  "generated_at": "2026-12-17T06:18:54",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-17T06:01:45"
+  "published_at": "2026-12-17T06:18:54"
 }
