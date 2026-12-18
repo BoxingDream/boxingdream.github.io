@@ -1064,7 +1064,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Theo Allotey",
+        "fighter_id": 972893160,
+        "picked_at": "2026-12-18T01:08:40",
+        "basis": "market"
+      },
       "result": null
     },
     {
@@ -1567,7 +1572,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Samuel Takyi",
+        "fighter_id": 981226035,
+        "picked_at": "2026-12-18T01:08:40",
+        "basis": "market"
+      },
       "result": null
     },
     {
@@ -2012,15 +2022,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Jonathan Tetteh",
+        "fighter_id": 923262091,
+        "picked_at": "2026-12-18T01:08:40",
+        "basis": "market"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-12-17",
-  "generated_at": "2026-12-17T17:09:42",
+  "data_as_of": "2026-12-18",
+  "generated_at": "2026-12-18T01:08:42",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-17T17:09:42"
+  "published_at": "2026-12-18T01:08:42"
 }
