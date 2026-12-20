@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-19-haney-paro",
     "title": "Haney vs Paro",
@@ -564,7 +564,10 @@
           "reach": 0.01
         }
       },
-      "result": null
+      "result": {
+        "text": "Devin Haney by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -1072,7 +1075,10 @@
         "picked_at": "2026-12-17T01:08:02",
         "basis": "market"
       },
-      "result": null
+      "result": {
+        "text": "Brian Norman Jr. by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
@@ -1583,7 +1589,10 @@
         "picked_at": "2026-12-17T01:08:02",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Jesus Ramos by TKO, round 12",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 4,
@@ -2090,7 +2099,10 @@
         "picked_at": "2026-12-17T17:09:17",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Delante Johnson by TKO, round 2",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 5,
@@ -2546,7 +2558,13 @@
         "picked_at": "2026-12-17T17:09:17",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Did not take place",
+        "verdict": "void",
+        "reason": "Called off: Top Rank's official weigh-in list has seven bouts and no Aokuso vs King; the owner reports a hand injury.",
+        "source": "https://toprank.com/news/weigh-in-results-devin-haney-vs-liam-paro",
+        "at": "2026-12-20T05:11:21"
+      }
     },
     {
       "order": 6,
@@ -2996,7 +3014,10 @@
         "picked_at": "2026-12-17T17:09:17",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Benjamin Johnson by KO, round 4",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 7,
@@ -3500,7 +3521,10 @@
         "picked_at": "2026-12-17T17:09:17",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Julius Ballo by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 8,
@@ -3950,7 +3974,10 @@
         "picked_at": "2026-12-17T17:09:17",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Jordan Roach by unanimous decision",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-12-17",
