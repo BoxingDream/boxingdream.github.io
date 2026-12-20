@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-19-cacace-ball",
     "title": "Cacace vs Ball",
@@ -563,7 +563,10 @@
           "reach": 0.052
         }
       },
-      "result": null
+      "result": {
+        "text": "Anthony Cacace by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -1107,7 +1110,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Lewis Crocker by TKO, round 3",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
@@ -1557,7 +1563,10 @@
         "picked_at": "2026-12-17T01:07:47",
         "basis": "market"
       },
-      "result": null
+      "result": {
+        "text": "Henry Turner by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 4,
@@ -2049,7 +2058,10 @@
         "picked_at": "2026-12-17T01:07:47",
         "basis": "market"
       },
-      "result": null
+      "result": {
+        "text": "Steven Cairns by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 5,
@@ -2499,7 +2511,10 @@
         "picked_at": "2026-12-17T01:07:47",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Eoghan Lavin by decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 6,
@@ -2949,7 +2964,10 @@
         "picked_at": "2026-12-17T17:08:39",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Adam Olaniyan by TKO, round 1",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 7,
@@ -3450,7 +3468,10 @@
         "picked_at": "2026-12-17T17:08:39",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Reese Lynch by TKO, round 3",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 8,
@@ -3900,7 +3921,10 @@
         "picked_at": "2026-12-17T17:08:39",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Machlan Arthur by KO, round 1",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 9,
@@ -4350,7 +4374,10 @@
         "picked_at": "2026-12-17T17:08:39",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Rashid Omar by KO, round 1",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 10,
@@ -4800,7 +4827,10 @@
         "picked_at": "2026-12-17T17:08:39",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Kyle Smith by decision",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-12-17",
