@@ -2967,7 +2967,10 @@
         "picked_at": "2026-12-19T01:08:12",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Divine Omojor by KO, round 1",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 7,
@@ -3417,7 +3420,10 @@
         "picked_at": "2026-12-19T17:09:24",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Jerry Lartey by corner retirement",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 8,
@@ -3867,7 +3873,10 @@
         "picked_at": "2026-12-19T17:09:24",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Abu Kamoko by decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 9,
