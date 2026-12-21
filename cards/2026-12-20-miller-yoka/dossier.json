@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-20-miller-yoka",
     "title": "Miller vs Yoka",
@@ -563,7 +563,10 @@
           "reach": -0.036
         }
       },
-      "result": null
+      "result": {
+        "text": "Jarrell Miller by KO, round 4",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -1070,7 +1073,10 @@
         "picked_at": "2026-12-18T01:08:40",
         "basis": "market"
       },
-      "result": null
+      "result": {
+        "text": "Theo Allotey by KO, round 10",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
@@ -1578,7 +1584,10 @@
         "picked_at": "2026-12-18T01:08:40",
         "basis": "market"
       },
-      "result": null
+      "result": {
+        "text": "Samuel Takyi by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 4,
@@ -2028,7 +2037,10 @@
         "picked_at": "2026-12-18T01:08:40",
         "basis": "market"
       },
-      "result": null
+      "result": {
+        "text": "Jonathan Tetteh by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 5,
@@ -2502,7 +2514,10 @@
         "picked_at": "2026-12-19T01:08:12",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Odel Kamara by TKO, round 3",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 6,
@@ -4302,7 +4317,10 @@
         "picked_at": "2026-12-19T17:09:24",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Jursly Vargas by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 10,
