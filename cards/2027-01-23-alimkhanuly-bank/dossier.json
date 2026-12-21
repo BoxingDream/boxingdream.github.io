@@ -11,7 +11,7 @@
     "promoter": "Gold Star Promotions & Primetime Boxing",
     "status": "final"
   },
-  "statement": "Alimkhanuly hasn't fought in 22 months.",
+  "statement": "Alimkhanuly hasn't boxed in 22 months.",
   "bouts": [
     {
       "order": 1,
@@ -1061,11 +1061,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-11-28",
-  "generated_at": "2026-11-28T23:01:32",
+  "data_as_of": "2026-12-21",
+  "generated_at": "2026-12-21T17:25:45",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-11-28T23:01:32"
+  "published_at": "2026-12-21T17:25:45"
 }
