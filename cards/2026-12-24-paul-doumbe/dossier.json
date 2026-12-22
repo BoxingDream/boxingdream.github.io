@@ -3079,7 +3079,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Jahmal Harvey",
+        "fighter_id": 872422,
+        "picked_at": "2026-12-22T01:08:47",
+        "basis": "market"
+      },
       "result": null
     },
     {
@@ -3584,7 +3589,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Skye Nicolson",
+        "fighter_id": 886826,
+        "picked_at": "2026-12-22T01:08:47",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -4086,7 +4096,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Mizuki Hiruta",
+        "fighter_id": 899773,
+        "picked_at": "2026-12-22T01:08:47",
+        "basis": "market"
+      },
       "result": null
     },
     {
@@ -4531,7 +4546,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Avious Griffin",
+        "fighter_id": 1304872640,
+        "picked_at": "2026-12-22T01:08:47",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -5033,7 +5053,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Yokasta Valle",
+        "fighter_id": 2119394971,
+        "picked_at": "2026-12-22T01:08:47",
+        "basis": "market"
+      },
       "result": null
     },
     {
@@ -5478,7 +5503,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Nelvie Tiafack",
+        "fighter_id": 1196712545,
+        "picked_at": "2026-12-22T01:08:47",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -5923,7 +5953,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Luan Medeiros",
+        "fighter_id": 1141755991,
+        "picked_at": "2026-12-22T01:08:47",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -6422,7 +6457,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Albina Moldazhanova",
+        "fighter_id": 2076626641,
+        "picked_at": "2026-12-22T01:08:47",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -6867,7 +6907,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Pedro Conceição",
+        "fighter_id": 1748481253,
+        "picked_at": "2026-12-22T01:08:47",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -7312,15 +7357,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Anahit Aroyan",
+        "fighter_id": 1232713028,
+        "picked_at": "2026-12-22T01:08:47",
+        "basis": "coin_flip"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-12-21",
-  "generated_at": "2026-12-21T17:25:00",
+  "data_as_of": "2026-12-22",
+  "generated_at": "2026-12-22T01:08:50",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-21T17:25:00"
+  "published_at": "2026-12-22T01:08:50"
 }

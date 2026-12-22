@@ -94,6 +94,9 @@ footer p { margin: 0 0 8px; max-width: 70ch; }
 .wrap h1 { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(4.2rem, 18vw, 7rem); line-height: .85; margin: 28px 0 6px; font-variant-numeric: tabular-nums; }
 .kick { color: var(--gold); margin: 0 0 14px; }
 .sum { color: var(--muted); margin: 0 0 22px; max-width: 34em; }
+.split { display: flex; flex-direction: column; gap: 4px; color: var(--muted); font-size: 12px; margin: 0 0 16px; max-width: 40em; }
+.split b { color: var(--paper); }
+.split .nw { font-style: normal; white-space: nowrap; }
 .strip { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 10px; }
 .strip i { width: 14px; height: 14px; display: block; }
 .strip i.hit { background: var(--gold); } .strip i.miss { background: var(--rule2); }
@@ -135,6 +138,7 @@ details.fine p { margin: 12px 0 0; max-width: 40em; }
 <main class="wrap">
   <h1>107&ndash;27</h1>
   <p class="kick mono">Our record · 80% called</p>
+  <p class="split mono"><span><b>Model picks 40&ndash;13</b> (75%)</span><span>Fallback picks 67&ndash;14 (83%): <i class="nw">by record 31&ndash;11</i>, <i class="nw">by the odds 6&ndash;0</i>, <i class="nw">billed first 30&ndash;3</i></span></p>
   <p class="sum">Every pick is locked before the opening bell and graded after the fight. Nothing is edited or deleted, and the <a href="../picks.jsonl">full ledger</a> is public.</p>
   <div class="strip" role="img" aria-label="107 called and 27 missed, oldest first"><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="miss"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="miss"></i><i class="hit"></i><i class="hit"></i></div>
   <p class="legend mono"><span><i class="hit"></i>Called it</span><span><i class="miss"></i>Missed</span></p>
@@ -609,7 +613,7 @@ details.fine p { margin: 12px 0 0; max-width: 40em; }
   <span class="sub">Our pick <b>Osleys Iglesias</b> · 8 October 2026<br>Osleys Iglesias by TKO, round 7<span class="fixed" title="This result line was corrected after it was published; the card page says what changed">corrected</span></span>
 <span class="g hit">Called it</span></li></ul>
   <h2>Awaiting results</h2>
-  <p class="mono">13 picks locked, fights still to come or results still to confirm</p>
+  <p class="mono">23 picks locked, fights still to come or results still to confirm</p>
   <ul class="rows"><li>
   <span class="f"><a href="../cards/2026-12-04-mcintyre-waitai/">Max McIntyre vs Francis Waitai</a></span>
   <span class="sub">Our pick <b>Max McIntyre</b><span class="tag">by record</span> · 4 December 2026</span>
@@ -644,6 +648,36 @@ details.fine p { margin: 12px 0 0; max-width: 40em; }
   <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Tamm Thibeault vs Melinda Watpool</a></span>
   <span class="sub">Our pick <b>Tamm Thibeault</b><span class="tag">clear</span> · 24 December 2026</span>
 <span class="g wait">Locked 17 Dec</span></li><li>
+  <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Jahmal Harvey vs Craig Morgan</a></span>
+  <span class="sub">Our pick <b>Jahmal Harvey</b><span class="tag">by the odds</span> · 24 December 2026</span>
+<span class="g wait">Locked 22 Dec</span></li><li>
+  <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Skye Nicolson vs Narymane Benloucif Berche</a></span>
+  <span class="sub">Our pick <b>Skye Nicolson</b><span class="tag">billed first</span> · 24 December 2026</span>
+<span class="g wait">Locked 22 Dec</span></li><li>
+  <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Mizuki Hiruta vs Stephanie Silva</a></span>
+  <span class="sub">Our pick <b>Mizuki Hiruta</b><span class="tag">by the odds</span> · 24 December 2026</span>
+<span class="g wait">Locked 22 Dec</span></li><li>
+  <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Avious Griffin vs Jhan Carlos Ubarnes</a></span>
+  <span class="sub">Our pick <b>Avious Griffin</b><span class="tag">by record</span> · 24 December 2026</span>
+<span class="g wait">Locked 22 Dec</span></li><li>
+  <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Yokasta Valle vs Brook Sibrian</a></span>
+  <span class="sub">Our pick <b>Yokasta Valle</b><span class="tag">by the odds</span> · 24 December 2026</span>
+<span class="g wait">Locked 22 Dec</span></li><li>
+  <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Nelvie Tiafack vs Seun Salami</a></span>
+  <span class="sub">Our pick <b>Nelvie Tiafack</b><span class="tag">billed first</span> · 24 December 2026</span>
+<span class="g wait">Locked 22 Dec</span></li><li>
+  <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Luan Medeiros vs Keshan Jacoby Koaly</a></span>
+  <span class="sub">Our pick <b>Luan Medeiros</b><span class="tag">billed first</span> · 24 December 2026</span>
+<span class="g wait">Locked 22 Dec</span></li><li>
+  <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Albina Moldazhanova vs Hélène Connart</a></span>
+  <span class="sub">Our pick <b>Albina Moldazhanova</b><span class="tag">by record</span> · 24 December 2026</span>
+<span class="g wait">Locked 22 Dec</span></li><li>
+  <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Pedro Conceição vs Noah Villaverde</a></span>
+  <span class="sub">Our pick <b>Pedro Conceição</b><span class="tag">billed first</span> · 24 December 2026</span>
+<span class="g wait">Locked 22 Dec</span></li><li>
+  <span class="f"><a href="../cards/2026-12-24-paul-doumbe/">Anahit Aroyan vs Sharadene Fortuin</a></span>
+  <span class="sub">Our pick <b>Anahit Aroyan</b><span class="tag">billed first</span> · 24 December 2026</span>
+<span class="g wait">Locked 22 Dec</span></li><li>
   <span class="f"><a href="../cards/2027-01-09-garner-dickens/">Ryan Garner vs James Dickens</a></span>
   <span class="sub">Our pick <b>Ryan Garner</b><span class="tag">clear</span> · 9 January 2027</span>
 <span class="g wait">Locked 28 Nov</span></li><li>
@@ -652,7 +686,7 @@ details.fine p { margin: 12px 0 0; max-width: 40em; }
 <span class="g wait">Locked 28 Nov</span></li></ul>
   <details class="fine">
     <summary class="mono">How the count works</summary>
-    <p>107 called, 27 missed (by record picks: 31 called, 11 missed; by the odds picks: 6 called, 0 missed; clear picks: 4 called, 1 missed; billed first picks: 30 called, 3 missed; strong picks: 9 called, 0 missed; lean picks: 2 called, 1 missed; narrow picks: 3 called, 3 missed), 1 push, 20 void (bout didn't take place), 13 awaiting results. Voids and pushes count neither way. A result needs two independent sources before it's graded.</p>
+    <p>107 called, 27 missed (by record picks: 31 called, 11 missed; by the odds picks: 6 called, 0 missed; clear picks: 4 called, 1 missed; billed first picks: 30 called, 3 missed; strong picks: 9 called, 0 missed; lean picks: 2 called, 1 missed; narrow picks: 3 called, 3 missed), 1 push, 20 void (bout didn't take place), 23 awaiting results. Voids and pushes count neither way. A result needs two independent sources before it's graded.</p>
   </details>
 </main>
 <div class="legal">

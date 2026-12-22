@@ -172,6 +172,8 @@ main.wrap { padding-top: 24px; }
 .belt { color: var(--gold); font-weight: 700; }
 .off { color: var(--paper); font-weight: 700; border: 1px solid var(--rule2); padding: 3px 9px; }
 .spec { margin-left: auto; }
+.bnote { margin: -8px 0 18px; color: var(--muted); font-size: 12px; line-height: 1.6; border-left: 2px solid var(--gold); padding-left: 10px; }
+.bnote a { color: var(--paper); }
 
 .poster { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: start; }
 .fighter.a { text-align: left; } .fighter.b { text-align: right; }
@@ -414,16 +416,16 @@ main.wrap { padding-top: 24px; }
   <li><a href="#fight-2"><span class="pl-ab">Cameron <span class="v">v</span> Mayer</span><span class="pl-pk a">Cameron</span><span class="pl-tg mono">strong</span></a></li>
   <li><a href="#fight-4"><span class="pl-ab">Overeem <span class="v">v</span> Zimmerman</span><span class="pl-pk a">Overeem</span><span class="pl-tg mono">narrow</span></a></li>
   <li><a href="#fight-5"><span class="pl-ab">Thibeault <span class="v">v</span> Watpool</span><span class="pl-pk a">Thibeault</span><span class="pl-tg mono">clear</span></a></li>
-  <li><a href="#fight-6"><span class="pl-ab">Harvey <span class="v">v</span> Morgan</span><span class="pl-pk">Pending</span></a></li>
-  <li><a href="#fight-7"><span class="pl-ab">Nicolson <span class="v">v</span> Berche</span><span class="pl-pk">Pending</span></a></li>
-  <li><a href="#fight-8"><span class="pl-ab">Hiruta <span class="v">v</span> Silva</span><span class="pl-pk">Pending</span></a></li>
-  <li><a href="#fight-9"><span class="pl-ab">Griffin <span class="v">v</span> Ubarnes</span><span class="pl-pk">Pending</span></a></li>
-  <li><a href="#fight-10"><span class="pl-ab">Valle <span class="v">v</span> Sibrian</span><span class="pl-pk">Pending</span></a></li>
-  <li><a href="#fight-11"><span class="pl-ab">Tiafack <span class="v">v</span> Salami</span><span class="pl-pk">Pending</span></a></li>
-  <li><a href="#fight-12"><span class="pl-ab">Medeiros <span class="v">v</span> Koaly</span><span class="pl-pk">Pending</span></a></li>
-  <li><a href="#fight-13"><span class="pl-ab">Moldazhanova <span class="v">v</span> Connart</span><span class="pl-pk">Pending</span></a></li>
-  <li><a href="#fight-14"><span class="pl-ab">Conceição <span class="v">v</span> Villaverde</span><span class="pl-pk">Pending</span></a></li>
-  <li><a href="#fight-15"><span class="pl-ab">Aroyan <span class="v">v</span> Fortuin</span><span class="pl-pk">Pending</span></a></li>
+  <li><a href="#fight-6"><span class="pl-ab">Harvey <span class="v">v</span> Morgan</span><span class="pl-pk a">Harvey</span><span class="pl-tg mono">by the odds</span></a></li>
+  <li><a href="#fight-7"><span class="pl-ab">Nicolson <span class="v">v</span> Berche</span><span class="pl-pk a">Nicolson</span><span class="pl-tg mono">billed first</span></a></li>
+  <li><a href="#fight-8"><span class="pl-ab">Hiruta <span class="v">v</span> Silva</span><span class="pl-pk a">Hiruta</span><span class="pl-tg mono">by the odds</span></a></li>
+  <li><a href="#fight-9"><span class="pl-ab">Griffin <span class="v">v</span> Ubarnes</span><span class="pl-pk a">Griffin</span><span class="pl-tg mono">by record</span></a></li>
+  <li><a href="#fight-10"><span class="pl-ab">Valle <span class="v">v</span> Sibrian</span><span class="pl-pk a">Valle</span><span class="pl-tg mono">by the odds</span></a></li>
+  <li><a href="#fight-11"><span class="pl-ab">Tiafack <span class="v">v</span> Salami</span><span class="pl-pk a">Tiafack</span><span class="pl-tg mono">billed first</span></a></li>
+  <li><a href="#fight-12"><span class="pl-ab">Medeiros <span class="v">v</span> Koaly</span><span class="pl-pk a">Medeiros</span><span class="pl-tg mono">billed first</span></a></li>
+  <li><a href="#fight-13"><span class="pl-ab">Moldazhanova <span class="v">v</span> Connart</span><span class="pl-pk a">Moldazhanova</span><span class="pl-tg mono">by record</span></a></li>
+  <li><a href="#fight-14"><span class="pl-ab">Conceição <span class="v">v</span> Villaverde</span><span class="pl-pk a">Conceição</span><span class="pl-tg mono">billed first</span></a></li>
+  <li><a href="#fight-15"><span class="pl-ab">Aroyan <span class="v">v</span> Fortuin</span><span class="pl-pk a">Aroyan</span><span class="pl-tg mono">billed first</span></a></li>
 </ol>
 </nav>
 <section class="bout" id="fight-1" aria-labelledby="bout-1">
@@ -460,7 +462,7 @@ main.wrap { padding-top: 24px; }
 <span class="call-t mono">Locked <time datetime="2026-11-27T01:14:06Z" title="27 Nov 2026, 01:14 UTC">Nov 26, 5:14 PM PT</time></span><ul class="why"><li class="pro">Paul is fresher: last fought 12 months ago, Doumbé 140 months ago</li><li class="pro">Paul has beaten far better fighters</li><li class="con">Against: Doumbé is harder to stop</li></ul><p class="call-n">Strong: a big edge. In testing, picks like this were right about 9 times in 10.</p><div class="call-o mono">
   <span class="k">Bookies</span>
   <span class="w">agree: Paul is the favorite</span>
-  <span class="t">Paul −233 · Doumbé +189 · median of 16 bookmakers via The Odds API, 21 Dec</span>
+  <span class="t">Paul −270 · Doumbé +200 · median of 15 bookmakers via The Odds API, 22 Dec</span>
 </div>  </div>
   <div class="fan" hidden data-key="2026-12-24-paul-doumbe#1" data-lock="2026-12-24T00:00:00Z" data-a="1020687802" data-b="1813579857" data-an="Paul" data-bn="Doumbé" data-ours="1020687802" data-result="">
     <span class="call-k mono">Your call</span>
@@ -692,7 +694,7 @@ main.wrap { padding-top: 24px; }
 <span class="call-t mono">Locked <time datetime="2026-11-20T17:07:28Z" title="20 Nov 2026, 17:07 UTC">Nov 20, 9:07 AM PT</time></span><ul class="why"><li class="pro">Cameron has beaten better fighters</li><li class="pro">Cameron hits harder: 8 of 23 wins by knockout, Mayer 5 of 22</li></ul><p class="call-n">Strong: a big edge. In testing, picks like this were right about 9 times in 10.</p><div class="call-o mono">
   <span class="k">Bookies</span>
   <span class="w">agree: Cameron is the favorite</span>
-  <span class="t">Cameron −226 · Mayer +182 · median of 16 bookmakers via The Odds API, 21 Dec</span>
+  <span class="t">Cameron −225 · Mayer +180 · median of 15 bookmakers via The Odds API, 22 Dec</span>
 </div>  </div>
   <div class="fan" hidden data-key="2026-12-24-paul-doumbe#2" data-lock="2026-12-24T00:00:00Z" data-a="1251035292" data-b="803614" data-an="Cameron" data-bn="Mayer" data-ours="1251035292" data-result="">
     <span class="call-k mono">Your call</span>
@@ -1000,7 +1002,7 @@ main.wrap { padding-top: 24px; }
 <span class="call-t mono">Locked <time datetime="2026-12-17T17:10:22Z" title="17 Dec 2026, 17:10 UTC">Dec 17, 9:10 AM PT</time></span><ul class="why"><li class="pro">Thibeault has beaten better fighters</li><li class="pro">Thibeault is younger: 30 to Watpool&#39;s 37</li></ul><p class="call-n">Clear: a clear edge. In testing, picks like this were right about 4 times in 5.</p><div class="call-o mono">
   <span class="k">Bookies</span>
   <span class="w">agree: Thibeault is the favorite</span>
-  <span class="t">Thibeault −2222 · Watpool +1000 · median of 12 bookmakers via The Odds API, 21 Dec</span>
+  <span class="t">Thibeault −2500 · Watpool +950 · median of 14 bookmakers via The Odds API, 22 Dec</span>
 </div>  </div>
   <div class="fan" hidden data-key="2026-12-24-paul-doumbe#5" data-lock="2026-12-24T00:00:00Z" data-a="1806549744" data-b="1467579804" data-an="Thibeault" data-bn="Watpool" data-ours="1806549744" data-result="">
     <span class="call-k mono">Your call</span>
@@ -1226,16 +1228,15 @@ main.wrap { padding-top: 24px; }
 <div class="nat">United Kingdom</div>    </div>
   </div>
 
-  <div class="call pending">
+  <div class="call a">
     <span class="call-k mono">Our pick</span>
-    <span class="call-v">Pending</span>
-    <span class="call-t mono">Finding fight records · locks two days out at the latest</span>
-<div class="call-o mono">
+    <span class="call-v"><span class="lean">Harvey</span><span class="conf"> · by the odds</span></span>
+<span class="call-t mono">Locked <time datetime="2026-12-22T01:08:47Z" title="22 Dec 2026, 01:08 UTC">Dec 21, 5:08 PM PT</time></span><p class="call-n">By the odds: no verified fight history, so the pick goes to the betting favourite</p><div class="call-o mono">
   <span class="k">Bookies</span>
-  <span class="w">favor Harvey</span>
-  <span class="t">Harvey −5000 · Morgan +1300 · median of 15 bookmakers via The Odds API, 21 Dec</span>
+  <span class="w">agree: Harvey is the favorite</span>
+  <span class="t">Harvey −5000 · Morgan +1300 · median of 14 bookmakers via The Odds API, 22 Dec</span>
 </div>  </div>
-  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#6" data-lock="2026-12-24T00:00:00Z" data-a="872422" data-b="984232900" data-an="Harvey" data-bn="Morgan" data-ours="" data-result="">
+  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#6" data-lock="2026-12-24T00:00:00Z" data-a="872422" data-b="984232900" data-an="Harvey" data-bn="Morgan" data-ours="872422" data-result="">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="872422">Harvey</button><button type="button" data-f="984232900">Morgan</button></div>
     <p class="fan-msg mono" aria-live="polite"></p>
@@ -1435,12 +1436,11 @@ main.wrap { padding-top: 24px; }
     </div>
   </div>
 
-  <div class="call pending">
+  <div class="call a">
     <span class="call-k mono">Our pick</span>
-    <span class="call-v">Pending</span>
-    <span class="call-t mono">Finding fight records · locks two days out at the latest</span>
-  </div>
-  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#7" data-lock="2026-12-24T00:00:00Z" data-a="886826" data-b="1521913121" data-an="Nicolson" data-bn="Berche" data-ours="" data-result="">
+    <span class="call-v"><span class="lean">Nicolson</span><span class="conf"> · billed first</span></span>
+<span class="call-t mono">Locked <time datetime="2026-12-22T01:08:47Z" title="22 Dec 2026, 01:08 UTC">Dec 21, 5:08 PM PT</time></span><p class="call-n">Billed first: no record to compare, so the pick goes to the fighter billed first</p>  </div>
+  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#7" data-lock="2026-12-24T00:00:00Z" data-a="886826" data-b="1521913121" data-an="Nicolson" data-bn="Berche" data-ours="886826" data-result="">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="886826">Nicolson</button><button type="button" data-f="1521913121">Berche</button></div>
     <p class="fan-msg mono" aria-live="polite"></p>
@@ -1518,16 +1518,15 @@ main.wrap { padding-top: 24px; }
     </div>
   </div>
 
-  <div class="call pending">
+  <div class="call a">
     <span class="call-k mono">Our pick</span>
-    <span class="call-v">Pending</span>
-    <span class="call-t mono">Finding fight records · locks two days out at the latest</span>
-<div class="call-o mono">
+    <span class="call-v"><span class="lean">Hiruta</span><span class="conf"> · by the odds</span></span>
+<span class="call-t mono">Locked <time datetime="2026-12-22T01:08:47Z" title="22 Dec 2026, 01:08 UTC">Dec 21, 5:08 PM PT</time></span><p class="call-n">By the odds: no verified fight history, so the pick goes to the betting favourite</p><div class="call-o mono">
   <span class="k">Bookies</span>
-  <span class="w">favor Hiruta</span>
-  <span class="t">Hiruta −2500 · Silva +1000 · median of 10 bookmakers via The Odds API, 21 Dec</span>
+  <span class="w">agree: Hiruta is the favorite</span>
+  <span class="t">Hiruta −2500 · Silva +1000 · median of 16 bookmakers via The Odds API, 22 Dec</span>
 </div>  </div>
-  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#8" data-lock="2026-12-24T00:00:00Z" data-a="899773" data-b="1424449770" data-an="Hiruta" data-bn="Silva" data-ours="" data-result="">
+  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#8" data-lock="2026-12-24T00:00:00Z" data-a="899773" data-b="1424449770" data-an="Hiruta" data-bn="Silva" data-ours="899773" data-result="">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="899773">Hiruta</button><button type="button" data-f="1424449770">Silva</button></div>
     <p class="fan-msg mono" aria-live="polite"></p>
@@ -1605,12 +1604,11 @@ main.wrap { padding-top: 24px; }
     </div>
   </div>
 
-  <div class="call pending">
+  <div class="call a">
     <span class="call-k mono">Our pick</span>
-    <span class="call-v">Pending</span>
-    <span class="call-t mono">Finding fight records · locks two days out at the latest</span>
-  </div>
-  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#9" data-lock="2026-12-24T00:00:00Z" data-a="1304872640" data-b="1673489692" data-an="Griffin" data-bn="Ubarnes" data-ours="" data-result="">
+    <span class="call-v"><span class="lean">Griffin</span><span class="conf"> · by record</span></span>
+<span class="call-t mono">Locked <time datetime="2026-12-22T01:08:47Z" title="22 Dec 2026, 01:08 UTC">Dec 21, 5:08 PM PT</time></span><p class="call-n">By record: no verified fight history</p>  </div>
+  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#9" data-lock="2026-12-24T00:00:00Z" data-a="1304872640" data-b="1673489692" data-an="Griffin" data-bn="Ubarnes" data-ours="1304872640" data-result="">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="1304872640">Griffin</button><button type="button" data-f="1673489692">Ubarnes</button></div>
     <p class="fan-msg mono" aria-live="polite"></p>
@@ -1647,16 +1645,15 @@ main.wrap { padding-top: 24px; }
     </div>
   </div>
 
-  <div class="call pending">
+  <div class="call a">
     <span class="call-k mono">Our pick</span>
-    <span class="call-v">Pending</span>
-    <span class="call-t mono">Finding fight records · locks two days out at the latest</span>
-<div class="call-o mono">
+    <span class="call-v"><span class="lean">Valle</span><span class="conf"> · by the odds</span></span>
+<span class="call-t mono">Locked <time datetime="2026-12-22T01:08:47Z" title="22 Dec 2026, 01:08 UTC">Dec 21, 5:08 PM PT</time></span><p class="call-n">By the odds: no verified fight history, so the pick goes to the betting favourite</p><div class="call-o mono">
   <span class="k">Bookies</span>
-  <span class="w">favor Valle</span>
-  <span class="t">Valle −707 · Sibrian +450 · median of 10 bookmakers via The Odds API, 21 Dec</span>
+  <span class="w">agree: Valle is the favorite</span>
+  <span class="t">Valle −700 · Sibrian +438 · median of 16 bookmakers via The Odds API, 22 Dec</span>
 </div>  </div>
-  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#10" data-lock="2026-12-24T00:00:00Z" data-a="2119394971" data-b="2127327153" data-an="Valle" data-bn="Sibrian" data-ours="" data-result="">
+  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#10" data-lock="2026-12-24T00:00:00Z" data-a="2119394971" data-b="2127327153" data-an="Valle" data-bn="Sibrian" data-ours="2119394971" data-result="">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="2119394971">Valle</button><button type="button" data-f="2127327153">Sibrian</button></div>
     <p class="fan-msg mono" aria-live="polite"></p>
@@ -1734,12 +1731,11 @@ main.wrap { padding-top: 24px; }
     </div>
   </div>
 
-  <div class="call pending">
+  <div class="call a">
     <span class="call-k mono">Our pick</span>
-    <span class="call-v">Pending</span>
-    <span class="call-t mono">Finding fight records · locks two days out at the latest</span>
-  </div>
-  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#11" data-lock="2026-12-24T00:00:00Z" data-a="1196712545" data-b="1621632540" data-an="Tiafack" data-bn="Salami" data-ours="" data-result="">
+    <span class="call-v"><span class="lean">Tiafack</span><span class="conf"> · billed first</span></span>
+<span class="call-t mono">Locked <time datetime="2026-12-22T01:08:47Z" title="22 Dec 2026, 01:08 UTC">Dec 21, 5:08 PM PT</time></span><p class="call-n">Billed first: no record to compare, so the pick goes to the fighter billed first</p>  </div>
+  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#11" data-lock="2026-12-24T00:00:00Z" data-a="1196712545" data-b="1621632540" data-an="Tiafack" data-bn="Salami" data-ours="1196712545" data-result="">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="1196712545">Tiafack</button><button type="button" data-f="1621632540">Salami</button></div>
     <p class="fan-msg mono" aria-live="polite"></p>
@@ -1776,12 +1772,11 @@ main.wrap { padding-top: 24px; }
     </div>
   </div>
 
-  <div class="call pending">
+  <div class="call a">
     <span class="call-k mono">Our pick</span>
-    <span class="call-v">Pending</span>
-    <span class="call-t mono">Finding fight records · locks two days out at the latest</span>
-  </div>
-  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#12" data-lock="2026-12-24T00:00:00Z" data-a="1141755991" data-b="1137363644" data-an="Medeiros" data-bn="Koaly" data-ours="" data-result="">
+    <span class="call-v"><span class="lean">Medeiros</span><span class="conf"> · billed first</span></span>
+<span class="call-t mono">Locked <time datetime="2026-12-22T01:08:47Z" title="22 Dec 2026, 01:08 UTC">Dec 21, 5:08 PM PT</time></span><p class="call-n">Billed first: no record to compare, so the pick goes to the fighter billed first</p>  </div>
+  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#12" data-lock="2026-12-24T00:00:00Z" data-a="1141755991" data-b="1137363644" data-an="Medeiros" data-bn="Koaly" data-ours="1141755991" data-result="">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="1141755991">Medeiros</button><button type="button" data-f="1137363644">Koaly</button></div>
     <p class="fan-msg mono" aria-live="polite"></p>
@@ -1818,12 +1813,11 @@ main.wrap { padding-top: 24px; }
 <div class="nat">Belgium</div><a class="frec mono" href="../../fighters/helene-connart/">Connart's full record</a>    </div>
   </div>
 
-  <div class="call pending">
+  <div class="call a">
     <span class="call-k mono">Our pick</span>
-    <span class="call-v">Pending</span>
-    <span class="call-t mono">Finding fight records · locks two days out at the latest</span>
-  </div>
-  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#13" data-lock="2026-12-24T00:00:00Z" data-a="2076626641" data-b="1271975" data-an="Moldazhanova" data-bn="Connart" data-ours="" data-result="">
+    <span class="call-v"><span class="lean">Moldazhanova</span><span class="conf"> · by record</span></span>
+<span class="call-t mono">Locked <time datetime="2026-12-22T01:08:47Z" title="22 Dec 2026, 01:08 UTC">Dec 21, 5:08 PM PT</time></span><p class="call-n">By record: no verified fight history</p>  </div>
+  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#13" data-lock="2026-12-24T00:00:00Z" data-a="2076626641" data-b="1271975" data-an="Moldazhanova" data-bn="Connart" data-ours="2076626641" data-result="">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="2076626641">Moldazhanova</button><button type="button" data-f="1271975">Connart</button></div>
     <p class="fan-msg mono" aria-live="polite"></p>
@@ -2030,12 +2024,11 @@ main.wrap { padding-top: 24px; }
     </div>
   </div>
 
-  <div class="call pending">
+  <div class="call a">
     <span class="call-k mono">Our pick</span>
-    <span class="call-v">Pending</span>
-    <span class="call-t mono">Finding fight records · locks two days out at the latest</span>
-  </div>
-  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#14" data-lock="2026-12-24T00:00:00Z" data-a="1748481253" data-b="1134176928" data-an="Conceição" data-bn="Villaverde" data-ours="" data-result="">
+    <span class="call-v"><span class="lean">Conceição</span><span class="conf"> · billed first</span></span>
+<span class="call-t mono">Locked <time datetime="2026-12-22T01:08:47Z" title="22 Dec 2026, 01:08 UTC">Dec 21, 5:08 PM PT</time></span><p class="call-n">Billed first: no record to compare, so the pick goes to the fighter billed first</p>  </div>
+  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#14" data-lock="2026-12-24T00:00:00Z" data-a="1748481253" data-b="1134176928" data-an="Conceição" data-bn="Villaverde" data-ours="1748481253" data-result="">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="1748481253">Conceição</button><button type="button" data-f="1134176928">Villaverde</button></div>
     <p class="fan-msg mono" aria-live="polite"></p>
@@ -2072,12 +2065,11 @@ main.wrap { padding-top: 24px; }
     </div>
   </div>
 
-  <div class="call pending">
+  <div class="call a">
     <span class="call-k mono">Our pick</span>
-    <span class="call-v">Pending</span>
-    <span class="call-t mono">Finding fight records · locks two days out at the latest</span>
-  </div>
-  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#15" data-lock="2026-12-24T00:00:00Z" data-a="1232713028" data-b="1385883780" data-an="Aroyan" data-bn="Fortuin" data-ours="" data-result="">
+    <span class="call-v"><span class="lean">Aroyan</span><span class="conf"> · billed first</span></span>
+<span class="call-t mono">Locked <time datetime="2026-12-22T01:08:47Z" title="22 Dec 2026, 01:08 UTC">Dec 21, 5:08 PM PT</time></span><p class="call-n">Billed first: no record to compare, so the pick goes to the fighter billed first</p>  </div>
+  <div class="fan" hidden data-key="2026-12-24-paul-doumbe#15" data-lock="2026-12-24T00:00:00Z" data-a="1232713028" data-b="1385883780" data-an="Aroyan" data-bn="Fortuin" data-ours="1232713028" data-result="">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="1232713028">Aroyan</button><button type="button" data-f="1385883780">Fortuin</button></div>
     <p class="fan-msg mono" aria-live="polite"></p>
@@ -2106,7 +2098,7 @@ main.wrap { padding-top: 24px; }
 
 <footer>
   <p><strong>How to read it.</strong> Bars show size, not who is better: each is drawn against 100% for rates, or against the larger of the two fighters for counts. Form: a solid pip is a win, an outlined pip is a loss, grey is a draw, and a red bar under a win means it ended inside the distance. A dash means the sample is too small to show or the record is incomplete, and the reason is printed under it. World title fights count the four major bodies: WBA, WBC, IBF and WBO.</p>
-  <p>Every figure is calculated from public fight records as they stood on the fight date. Figures last changed 21 December 2026. The records are re-checked every day until the fight. Sources: Wikipedia (CC BY-SA 4.0), Wikidata. Wikipedia text is licensed CC BY-SA 4.0.</p>
+  <p>Every figure is calculated from public fight records as they stood on the fight date. Figures last changed 22 December 2026. The records are re-checked every day until the fight. Sources: Wikipedia (CC BY-SA 4.0), Wikidata. Wikipedia text is licensed CC BY-SA 4.0.</p>
 </footer>
 </main>
 <div class="legal">
