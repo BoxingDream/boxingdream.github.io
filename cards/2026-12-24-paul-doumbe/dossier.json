@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-24-paul-doumbe",
     "title": "Paul vs Doumbé",
@@ -535,7 +535,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Cédric Doumbé by KO, round 6",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -1090,7 +1093,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Chantelle Cameron by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
@@ -2040,7 +2046,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Alistair Overeem by TKO, round 5",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 5,
@@ -2581,7 +2590,10 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Tamm Thibeault by TKO, round 2",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 6,
@@ -3085,7 +3097,10 @@
         "picked_at": "2026-12-22T01:08:47",
         "basis": "market"
       },
-      "result": null
+      "result": {
+        "text": "Jahmal Harvey by KO, round 1",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 7,
@@ -3595,7 +3610,10 @@
         "picked_at": "2026-12-22T01:08:47",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Skye Nicolson by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 8,
@@ -4102,7 +4120,10 @@
         "picked_at": "2026-12-22T01:08:47",
         "basis": "market"
       },
-      "result": null
+      "result": {
+        "text": "Mizuki Hiruta by TKO, round 9",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 9,
@@ -4552,7 +4573,10 @@
         "picked_at": "2026-12-22T01:08:47",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Jhan Carlos Ubarnes by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 10,
@@ -5059,7 +5083,10 @@
         "picked_at": "2026-12-22T01:08:47",
         "basis": "market"
       },
-      "result": null
+      "result": {
+        "text": "Yokasta Valle by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 11,
@@ -5964,7 +5991,10 @@
         "picked_at": "2026-12-23T14:47:41",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Nelvie Tiafack by TKO, round 1",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 13,
@@ -6414,7 +6444,10 @@
         "picked_at": "2026-12-22T01:08:47",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Luan Medeiros by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 14,
@@ -6918,7 +6951,10 @@
         "picked_at": "2026-12-22T01:08:47",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Albina Moldazhanova by TKO, round 4",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 15,
@@ -7368,7 +7404,10 @@
         "picked_at": "2026-12-22T01:08:47",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Pedro Conceição by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 16,
@@ -7818,7 +7857,10 @@
         "picked_at": "2026-12-22T01:08:47",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Anahit Aroyan by unanimous decision",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-12-23",
