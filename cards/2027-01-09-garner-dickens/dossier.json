@@ -11,7 +11,7 @@
     "promoter": "Queensberry Promotions",
     "status": "final"
   },
-  "statement": "Garner's unbeaten record (20-0-0) is on the line against Dickens, who has already lost 6 times.",
+  "statement": null,
   "bouts": [
     {
       "order": 1,
@@ -558,14 +558,20 @@
           "reach": 0.0
         }
       },
-      "result": null
+      "result": {
+        "text": "Did not take place",
+        "verdict": "void",
+        "reason": "Queensberry cancelled the Coastal Chaos show because Ryan Garner is injured; no new date has been set.",
+        "source": "https://sports.yahoo.com/boxing/articles/garners-title-defence-against-dickens-155408603.html",
+        "date": "2026-11-30"
+      }
     }
   ],
-  "data_as_of": "2026-12-17",
-  "generated_at": "2026-12-17T17:29:03",
+  "data_as_of": "2026-12-25",
+  "generated_at": "2026-12-26T14:46:59",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-17T17:29:03"
+  "published_at": "2026-12-26T14:46:59"
 }
