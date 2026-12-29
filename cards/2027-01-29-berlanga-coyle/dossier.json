@@ -573,7 +573,7 @@
       "weight_class": "Welterweight",
       "scheduled_rounds": 10,
       "title": null,
-      "blocked": true,
+      "blocked": false,
       "fighters": [
         {
           "id": 1682848773,
@@ -601,14 +601,14 @@
           "surname": "Salas",
           "short": "Salas",
           "alias": null,
-          "nationality": null,
-          "record": "Record not found yet",
+          "nationality": "Mexico",
+          "record": "24-3-2",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
-            "draw": 0,
-            "loss": 0,
-            "total": 0
+            "ko": 18,
+            "dec": 6,
+            "draw": 2,
+            "loss": 3,
+            "total": 29
           },
           "photo": null,
           "initials": "RS"
@@ -703,8 +703,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "2026-07-26",
+                "d": null,
                 "n": null
               },
               "bar": null
@@ -718,13 +718,13 @@
                 "n": 11.2
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "6.1 months",
+                "d": null,
+                "n": 6.1
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 54.5
               }
             },
             {
@@ -736,13 +736,13 @@
                 "n": 1
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "2",
+                "d": null,
+                "n": 2
               },
               "bar": {
-                "a": 100.0,
-                "b": 0.0
+                "a": 50.0,
+                "b": 100.0
               }
             },
             {
@@ -754,13 +754,13 @@
                 "n": 0.67
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "2.3",
+                "d": null,
+                "n": 2.33
               },
               "bar": {
-                "a": 100.0,
-                "b": 0.0
+                "a": 28.8,
+                "b": 100.0
               }
             },
             {
@@ -773,7 +773,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "last weight class unknown",
                 "n": null
               },
               "bar": null
@@ -807,8 +807,29 @@
                 "d": null
               },
               "b": {
-                "results": [],
-                "d": "data incomplete"
+                "results": [
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "W",
+                    "ko": false
+                  },
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "L",
+                    "ko": false
+                  }
+                ],
+                "d": null
               }
             }
           ]
@@ -827,7 +848,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "records known for only 1 of 29 opponents",
                 "n": null
               },
               "bar": null
@@ -842,7 +863,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "records known for 1 of last 5",
                 "n": null
               },
               "bar": null
@@ -856,8 +877,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "0-1-0",
+                "d": "1 fights",
                 "n": null
               },
               "bar": null
@@ -877,13 +898,13 @@
                 "n": 79.2
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "75%",
+                "d": "18 of 24 wins",
+                "n": 75.0
               },
               "bar": {
                 "a": 79.2,
-                "b": 0.0
+                "b": 75.0
               }
             },
             {
@@ -896,7 +917,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "only 0 wins over rated winners",
                 "n": null
               },
               "bar": null
@@ -910,8 +931,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "0 of 29",
+                "d": "never stopped",
                 "n": null
               },
               "bar": null
@@ -931,13 +952,13 @@
                 "n": 12
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "Round 10",
+                "d": null,
+                "n": 10
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 83.3
               }
             },
             {
@@ -949,13 +970,13 @@
                 "n": 4
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "1",
+                "d": null,
+                "n": 1
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 25.0
               }
             },
             {
@@ -967,9 +988,9 @@
                 "n": 1
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "0",
+                "d": null,
+                "n": 0
               },
               "bar": {
                 "a": 100.0,
@@ -985,13 +1006,13 @@
                 "n": 24.0
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "33%",
+                "d": "27 decided fights",
+                "n": 33.3
               },
               "bar": {
                 "a": 24.0,
-                "b": 0.0
+                "b": 33.3
               }
             },
             {
@@ -1003,9 +1024,9 @@
                 "n": 1
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "0",
+                "d": null,
+                "n": 0
               },
               "bar": {
                 "a": 100.0,
@@ -1027,8 +1048,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "0-0-0",
+                "d": "1 opponents with known stance",
                 "n": null
               },
               "bar": null
@@ -1067,7 +1088,26 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Andy Hiraoka",
+        "fighter_id": 1682848773,
+        "picked_at": "2026-12-29T18:04:27",
+        "prob": 0.667,
+        "pushes": {
+          "activity": -0.171,
+          "age": 0.0,
+          "chin": 0.0,
+          "experience": 0.085,
+          "height": 0.0,
+          "ko_rate": 0.036,
+          "layoff": -0.036,
+          "opp_known": 0.025,
+          "opp_quality": 0.031,
+          "rating": 0.705,
+          "reach": 0.0,
+          "world_title": 0.021
+        }
+      },
       "result": null
     },
     {
@@ -1105,13 +1145,13 @@
           "short": "Panin",
           "alias": null,
           "nationality": null,
-          "record": "Record not found yet",
+          "record": "25-2-0",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
+            "ko": 17,
+            "dec": 8,
             "draw": 0,
-            "loss": 0,
-            "total": 0
+            "loss": 2,
+            "total": 27
           },
           "photo": null,
           "initials": "VP"
@@ -1571,10 +1611,10 @@
     }
   ],
   "data_as_of": "2026-12-29",
-  "generated_at": "2026-12-29T01:35:56",
+  "generated_at": "2026-12-29T18:12:03",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-29T01:35:56"
+  "published_at": "2026-12-29T18:12:03"
 }

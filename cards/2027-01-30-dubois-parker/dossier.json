@@ -11,7 +11,7 @@
     "promoter": "Queensberry Promotions",
     "status": "final"
   },
-  "statement": "Dubois stops opponents at 96%, against Parker's 68%.",
+  "statement": "Dubois stops opponents at 96%, against Parker's 67%.",
   "bouts": [
     {
       "order": 1,
@@ -48,13 +48,13 @@
           "short": "Parker",
           "alias": null,
           "nationality": "New Zealand/Samoan",
-          "record": "37-4-0",
+          "record": "36-4-0",
           "record_bar": {
-            "ko": 25,
+            "ko": 24,
             "dec": 12,
             "draw": 0,
             "loss": 4,
-            "total": 41
+            "total": 40
           },
           "photo": null,
           "initials": "JP"
@@ -299,7 +299,7 @@
               },
               "b": {
                 "v": "90%",
-                "d": "26 of 41 opponents",
+                "d": "26 of 40 opponents",
                 "n": 89.6
               },
               "bar": {
@@ -355,13 +355,13 @@
                 "n": 95.8
               },
               "b": {
-                "v": "68%",
-                "d": "25 of 37 wins",
-                "n": 67.6
+                "v": "67%",
+                "d": "24 of 36 wins",
+                "n": 66.7
               },
               "bar": {
                 "a": 95.8,
-                "b": 67.6
+                "b": 66.7
               }
             },
             {
@@ -391,7 +391,7 @@
                 "n": null
               },
               "b": {
-                "v": "2 of 41",
+                "v": "2 of 40",
                 "d": "0 fights ago",
                 "n": null
               },
@@ -466,13 +466,13 @@
                 "n": 3.7
               },
               "b": {
-                "v": "34%",
-                "d": "41 decided fights",
-                "n": 34.1
+                "v": "35%",
+                "d": "40 decided fights",
+                "n": 35.0
               },
               "bar": {
                 "a": 3.7,
-                "b": 34.1
+                "b": 35.0
               }
             },
             {
@@ -509,7 +509,7 @@
               },
               "b": {
                 "v": "1-0-0",
-                "d": "28 opponents with known stance",
+                "d": "27 opponents with known stance",
                 "n": null
               },
               "bar": null
@@ -573,10 +573,10 @@
     }
   ],
   "data_as_of": "2026-12-29",
-  "generated_at": "2026-12-29T01:52:45",
+  "generated_at": "2026-12-29T18:12:19",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-29T01:52:45"
+  "published_at": "2026-12-29T18:12:19"
 }

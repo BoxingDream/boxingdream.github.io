@@ -11,7 +11,7 @@
     "promoter": "Most Valuable Promotions",
     "status": "final"
   },
-  "statement": null,
+  "statement": "Collazo's unbeaten record (15-0-0) is on the line against Canoy, who has already lost 5 times.",
   "bouts": [
     {
       "order": 1,
@@ -525,7 +525,7 @@
       "weight_class": "Minimumweight",
       "scheduled_rounds": 12,
       "title": "WBA and The Ring Minimumweight",
-      "blocked": true,
+      "blocked": false,
       "fighters": [
         {
           "id": 1798772787,
@@ -659,8 +659,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "2026-10-11",
+                "d": null,
                 "n": null
               },
               "bar": null
@@ -674,13 +674,13 @@
                 "n": 6.7
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "3.0 months",
+                "d": null,
+                "n": 3.0
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 44.8
               }
             },
             {
@@ -692,13 +692,13 @@
                 "n": 2
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "2",
+                "d": null,
+                "n": 2
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 100.0
               }
             },
             {
@@ -710,13 +710,13 @@
                 "n": 2.33
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "2.0",
+                "d": null,
+                "n": 2.0
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 85.8
               }
             },
             {
@@ -729,7 +729,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "last weight class unknown",
                 "n": null
               },
               "bar": null
@@ -763,8 +763,29 @@
                 "d": null
               },
               "b": {
-                "results": [],
-                "d": "data incomplete"
+                "results": [
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "W",
+                    "ko": false
+                  },
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "W",
+                    "ko": false
+                  },
+                  {
+                    "r": "W",
+                    "ko": false
+                  }
+                ],
+                "d": null
               }
             }
           ]
@@ -783,7 +804,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "records known for only 4 of 34 opponents",
                 "n": null
               },
               "bar": null
@@ -798,7 +819,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "records known for 0 of last 5",
                 "n": null
               },
               "bar": null
@@ -812,8 +833,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "1-2-0",
+                "d": "4 fights",
                 "n": null
               },
               "bar": null
@@ -833,13 +854,13 @@
                 "n": 80.0
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "58%",
+                "d": "15 of 26 wins",
+                "n": 57.7
               },
               "bar": {
                 "a": 80.0,
-                "b": 0.0
+                "b": 57.7
               }
             },
             {
@@ -852,7 +873,7 @@
               },
               "b": {
                 "v": null,
-                "d": "data incomplete",
+                "d": "only 1 wins over rated winners",
                 "n": null
               },
               "bar": {
@@ -869,8 +890,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "2 of 34",
+                "d": "18 fights ago",
                 "n": null
               },
               "bar": null
@@ -890,13 +911,13 @@
                 "n": 12
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "Round 12",
+                "d": null,
+                "n": 12
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 100.0
               }
             },
             {
@@ -908,13 +929,13 @@
                 "n": 2
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "2",
+                "d": null,
+                "n": 2
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 100.0
               }
             },
             {
@@ -926,13 +947,13 @@
                 "n": 2
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "1",
+                "d": null,
+                "n": 1
               },
               "bar": {
                 "a": 100.0,
-                "b": 0.0
+                "b": 50.0
               }
             },
             {
@@ -944,13 +965,13 @@
                 "n": 20.0
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "45%",
+                "d": "31 decided fights",
+                "n": 45.2
               },
               "bar": {
                 "a": 20.0,
-                "b": 0.0
+                "b": 45.2
               }
             },
             {
@@ -962,9 +983,9 @@
                 "n": 8
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
-                "n": null
+                "v": "0",
+                "d": null,
+                "n": 0
               },
               "bar": {
                 "a": 100.0,
@@ -986,8 +1007,8 @@
                 "n": null
               },
               "b": {
-                "v": null,
-                "d": "data incomplete",
+                "v": "0-2-0",
+                "d": "7 opponents with known stance",
                 "n": null
               },
               "bar": null
@@ -1025,7 +1046,26 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Oscar Collazo",
+        "fighter_id": 1798772787,
+        "picked_at": "2026-12-29T17:10:05",
+        "prob": 0.922,
+        "pushes": {
+          "activity": 0.034,
+          "age": 0.198,
+          "chin": 0.291,
+          "experience": 0.405,
+          "height": -0.021,
+          "ko_rate": 0.192,
+          "layoff": -0.026,
+          "opp_known": 0.045,
+          "opp_quality": -0.021,
+          "rating": 1.242,
+          "reach": 0.0,
+          "world_title": 0.171
+        }
+      },
       "result": null
     },
     {
@@ -1529,10 +1569,10 @@
     }
   ],
   "data_as_of": "2026-12-29",
-  "generated_at": "2026-12-29T01:07:31",
+  "generated_at": "2026-12-29T17:28:31",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-29T01:07:31"
+  "published_at": "2026-12-29T17:28:31"
 }
