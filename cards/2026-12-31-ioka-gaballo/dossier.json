@@ -594,14 +594,14 @@
           "surname": "Vargas",
           "short": "Vargas",
           "alias": null,
-          "nationality": null,
-          "record": "Record not found yet",
+          "nationality": "Venezuela",
+          "record": "22-0-0",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
+            "ko": 16,
+            "dec": 6,
             "draw": 0,
             "loss": 0,
-            "total": 0
+            "total": 22
           },
           "photo": null,
           "initials": "JV"
@@ -1059,7 +1059,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Daiya Kira",
+        "fighter_id": 1174629510,
+        "picked_at": "2026-12-29T01:11:49",
+        "basis": "coin_flip"
+      },
       "result": null
     },
     {
@@ -1078,13 +1083,13 @@
           "short": "Ozaki",
           "alias": null,
           "nationality": null,
-          "record": "Record not found yet",
+          "record": "10-0-1",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
-            "draw": 0,
+            "ko": 8,
+            "dec": 2,
+            "draw": 1,
             "loss": 0,
-            "total": 0
+            "total": 11
           },
           "photo": null,
           "initials": "YO"
@@ -1096,14 +1101,14 @@
           "surname": "Magramo",
           "short": "Magramo",
           "alias": null,
-          "nationality": null,
-          "record": "Record not found yet",
+          "nationality": "Philippines",
+          "record": "22-2-1",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
-            "draw": 0,
-            "loss": 0,
-            "total": 0
+            "ko": 12,
+            "dec": 10,
+            "draw": 1,
+            "loss": 2,
+            "total": 25
           },
           "photo": null,
           "initials": "AM"
@@ -1504,7 +1509,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Yuga Ozaki",
+        "fighter_id": 1346988841,
+        "picked_at": "2026-12-29T01:11:49",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -1788,7 +1798,7 @@
               "label": "Opponents' win rate at the time",
               "a": {
                 "v": null,
-                "d": "records known for only 5 of 28 opponents",
+                "d": "records known for only 6 of 28 opponents",
                 "n": null
               },
               "b": {
@@ -1803,7 +1813,7 @@
               "label": "Same, last 5 fights",
               "a": {
                 "v": null,
-                "d": "records known for 1 of last 5",
+                "d": "records known for 2 of last 5",
                 "n": null
               },
               "b": {
@@ -1817,8 +1827,8 @@
               "type": "pair",
               "label": "Record vs winning-record opponents",
               "a": {
-                "v": "2-3-0",
-                "d": "5 fights",
+                "v": "2-4-0",
+                "d": "6 fights",
                 "n": null
               },
               "b": {
@@ -2069,13 +2079,13 @@
           "short": "Juri",
           "alias": null,
           "nationality": null,
-          "record": "Record not found yet",
+          "record": "9-1-2",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
-            "draw": 0,
-            "loss": 0,
-            "total": 0
+            "ko": 3,
+            "dec": 6,
+            "draw": 2,
+            "loss": 1,
+            "total": 12
           },
           "photo": null,
           "initials": "KJ"
@@ -2088,13 +2098,13 @@
           "short": "Baba",
           "alias": null,
           "nationality": null,
-          "record": "Record not found yet",
+          "record": "4-3-2",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
-            "draw": 0,
-            "loss": 0,
-            "total": 0
+            "ko": 1,
+            "dec": 3,
+            "draw": 2,
+            "loss": 3,
+            "total": 9
           },
           "photo": null,
           "initials": "RB"
@@ -2495,7 +2505,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Kantaro Juri",
+        "fighter_id": 1715232002,
+        "picked_at": "2026-12-29T01:11:49",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -2532,14 +2547,14 @@
           "surname": "Santisima Jr.",
           "short": "Santisima Jr.",
           "alias": null,
-          "nationality": null,
-          "record": "Record not found yet",
+          "nationality": "Philippines",
+          "record": "14-2-0",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
+            "ko": 8,
+            "dec": 6,
             "draw": 0,
-            "loss": 0,
-            "total": 0
+            "loss": 2,
+            "total": 16
           },
           "photo": null,
           "initials": "AS"
@@ -2997,7 +3012,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Alex Santisima Jr.",
+        "fighter_id": 1548754767,
+        "picked_at": "2026-12-29T01:11:49",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -3016,13 +3036,13 @@
           "short": "Yura",
           "alias": null,
           "nationality": null,
-          "record": "Record not found yet",
+          "record": "6-0-0",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
+            "ko": 5,
+            "dec": 1,
             "draw": 0,
             "loss": 0,
-            "total": 0
+            "total": 6
           },
           "photo": null,
           "initials": "KY"
@@ -3034,14 +3054,14 @@
           "surname": "Pinili",
           "short": "Pinili",
           "alias": null,
-          "nationality": null,
-          "record": "Record not found yet",
+          "nationality": "Philippines",
+          "record": "9-5-1",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
-            "draw": 0,
-            "loss": 0,
-            "total": 0
+            "ko": 7,
+            "dec": 2,
+            "draw": 1,
+            "loss": 5,
+            "total": 15
           },
           "photo": null,
           "initials": "RP"
@@ -3442,7 +3462,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Kenshin Yura",
+        "fighter_id": 1942115998,
+        "picked_at": "2026-12-29T01:11:49",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -3461,13 +3486,13 @@
           "short": "Fujiwara",
           "alias": null,
           "nationality": null,
-          "record": "Record not found yet",
+          "record": "10-5-1",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
-            "draw": 0,
-            "loss": 0,
-            "total": 0
+            "ko": 3,
+            "dec": 7,
+            "draw": 1,
+            "loss": 5,
+            "total": 16
           },
           "photo": null,
           "initials": "AF"
@@ -3479,14 +3504,14 @@
           "surname": "Sanpokang",
           "short": "Sanpokang",
           "alias": null,
-          "nationality": null,
-          "record": "Record not found yet",
+          "nationality": "Thailand",
+          "record": "12-7-0",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
+            "ko": 8,
+            "dec": 4,
             "draw": 0,
-            "loss": 0,
-            "total": 0
+            "loss": 7,
+            "total": 19
           },
           "photo": null,
           "initials": "PS"
@@ -3887,7 +3912,12 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Peeyalux Sanpokang",
+        "fighter_id": 1624908303,
+        "picked_at": "2026-12-29T01:11:49",
+        "basis": "record"
+      },
       "result": null
     },
     {
@@ -3924,14 +3954,14 @@
           "surname": "Rondon",
           "short": "Rondon",
           "alias": null,
-          "nationality": null,
-          "record": "Record not found yet",
+          "nationality": "Venezuela",
+          "record": "25-6-1",
           "record_bar": {
-            "ko": 0,
-            "dec": 0,
-            "draw": 0,
-            "loss": 0,
-            "total": 0
+            "ko": 19,
+            "dec": 6,
+            "draw": 1,
+            "loss": 6,
+            "total": 32
           },
           "photo": null,
           "initials": "YR"
@@ -4145,7 +4175,7 @@
               "label": "Opponents' win rate at the time",
               "a": {
                 "v": null,
-                "d": "records known for only 9 of 28 opponents",
+                "d": "records known for only 10 of 28 opponents",
                 "n": null
               },
               "b": {
@@ -4160,8 +4190,8 @@
               "label": "Same, last 5 fights",
               "a": {
                 "v": "93%",
-                "d": "4 of last 5",
-                "n": 92.6
+                "d": "5 of last 5",
+                "n": 93.1
               },
               "b": {
                 "v": null,
@@ -4169,7 +4199,7 @@
                 "n": null
               },
               "bar": {
-                "a": 92.6,
+                "a": 93.1,
                 "b": 0.0
               }
             },
@@ -4177,8 +4207,8 @@
               "type": "pair",
               "label": "Record vs winning-record opponents",
               "a": {
-                "v": "4-3-2",
-                "d": "9 fights",
+                "v": "4-3-3",
+                "d": "10 fights",
                 "n": null
               },
               "b": {
@@ -4395,15 +4425,20 @@
           ]
         }
       ],
-      "pick": null,
+      "pick": {
+        "text": "Yonnaiquer Rondon",
+        "fighter_id": 1143338024,
+        "picked_at": "2026-12-29T01:11:49",
+        "basis": "record"
+      },
       "result": null
     }
   ],
-  "data_as_of": "2026-12-28",
-  "generated_at": "2026-12-28T17:25:42",
+  "data_as_of": "2026-12-29",
+  "generated_at": "2026-12-29T01:11:52",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-28T17:25:42"
+  "published_at": "2026-12-29T01:11:52"
 }

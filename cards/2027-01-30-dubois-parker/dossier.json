@@ -1,0 +1,582 @@
+{
+  "schema_version": 2,
+  "status": "published",
+  "card": {
+    "slug": "2027-01-30-dubois-parker",
+    "title": "Dubois vs Parker",
+    "date": "2027-01-30",
+    "venue": "Co-op Live",
+    "location": "Manchester, England, UK",
+    "broadcaster": "DAZN PPV",
+    "promoter": "Queensberry Promotions",
+    "status": "final"
+  },
+  "statement": "Dubois stops opponents at 96%, against Parker's 68%.",
+  "bouts": [
+    {
+      "order": 1,
+      "main_event": true,
+      "weight_class": "Heavyweight",
+      "scheduled_rounds": 12,
+      "title": "WBO Heavyweight",
+      "blocked": false,
+      "fighters": [
+        {
+          "id": 1411737330,
+          "name": "Daniel Dubois",
+          "given": "Daniel",
+          "surname": "Dubois",
+          "short": "Dubois",
+          "alias": null,
+          "nationality": "England",
+          "record": "24-3-0",
+          "record_bar": {
+            "ko": 23,
+            "dec": 1,
+            "draw": 0,
+            "loss": 3,
+            "total": 27
+          },
+          "photo": null,
+          "initials": "DD"
+        },
+        {
+          "id": 2101537230,
+          "name": "Joseph Parker",
+          "given": "Joseph",
+          "surname": "Parker",
+          "short": "Parker",
+          "alias": null,
+          "nationality": "New Zealand/Samoan",
+          "record": "37-4-0",
+          "record_bar": {
+            "ko": 25,
+            "dec": 12,
+            "draw": 0,
+            "loss": 4,
+            "total": 41
+          },
+          "photo": null,
+          "initials": "JP"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Physical",
+          "chips": [
+            "Parker is 5.7 years older",
+            "Dubois is 3 cm taller",
+            "Dubois has 5 cm more reach",
+            "Same stance"
+          ],
+          "rows": [
+            {
+              "type": "pair",
+              "label": "Age",
+              "a": {
+                "v": "29",
+                "d": null,
+                "n": 29.4
+              },
+              "b": {
+                "v": "35",
+                "d": null,
+                "n": 35.1
+              },
+              "bar": {
+                "a": 83.8,
+                "b": 100.0
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Height",
+              "a": {
+                "v": "196 cm",
+                "d": null,
+                "n": 196.0
+              },
+              "b": {
+                "v": "193 cm",
+                "d": null,
+                "n": 193.0
+              },
+              "bar": {
+                "a": 100.0,
+                "b": 98.5
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Reach",
+              "a": {
+                "v": "198 cm",
+                "d": null,
+                "n": 198.0
+              },
+              "b": {
+                "v": "193 cm",
+                "d": null,
+                "n": 193.0
+              },
+              "bar": {
+                "a": 100.0,
+                "b": 97.5
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Stance",
+              "a": {
+                "v": "Orthodox",
+                "d": null,
+                "n": null
+              },
+              "b": {
+                "v": "Orthodox",
+                "d": null,
+                "n": null
+              },
+              "bar": null
+            }
+          ]
+        },
+        {
+          "title": "Activity",
+          "chips": [],
+          "rows": [
+            {
+              "type": "pair",
+              "label": "Last fought",
+              "a": {
+                "v": "2026-10-17",
+                "d": null,
+                "n": null
+              },
+              "b": {
+                "v": "2025-10-25",
+                "d": null,
+                "n": null
+              },
+              "bar": null
+            },
+            {
+              "type": "pair",
+              "label": "Since last fight",
+              "a": {
+                "v": "3.4 months",
+                "d": null,
+                "n": 3.4
+              },
+              "b": {
+                "v": "15.2 months",
+                "d": null,
+                "n": 15.2
+              },
+              "bar": {
+                "a": 22.4,
+                "b": 100.0
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Fights, last 12 months",
+              "a": {
+                "v": "2",
+                "d": null,
+                "n": 2
+              },
+              "b": {
+                "v": "0",
+                "d": null,
+                "n": 0
+              },
+              "bar": {
+                "a": 100.0,
+                "b": 0.0
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Fights per year (3 yr)",
+              "a": {
+                "v": "1.7",
+                "d": null,
+                "n": 1.67
+              },
+              "b": {
+                "v": "1.0",
+                "d": null,
+                "n": 1.0
+              },
+              "bar": {
+                "a": 100.0,
+                "b": 59.9
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Weight class vs last fight",
+              "a": {
+                "v": "same",
+                "d": null,
+                "n": null
+              },
+              "b": {
+                "v": "same",
+                "d": null,
+                "n": null
+              },
+              "bar": null
+            },
+            {
+              "type": "form",
+              "label": "Last 5 fights",
+              "a": {
+                "results": [
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "L",
+                    "ko": false
+                  },
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "W",
+                    "ko": true
+                  }
+                ],
+                "d": null
+              },
+              "b": {
+                "results": [
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "W",
+                    "ko": false
+                  },
+                  {
+                    "r": "W",
+                    "ko": false
+                  },
+                  {
+                    "r": "W",
+                    "ko": true
+                  },
+                  {
+                    "r": "L",
+                    "ko": false
+                  }
+                ],
+                "d": null
+              }
+            }
+          ]
+        },
+        {
+          "title": "Opposition",
+          "chips": [],
+          "rows": [
+            {
+              "type": "pair",
+              "label": "Opponents' win rate at the time",
+              "a": {
+                "v": "94%",
+                "d": "15 of 27 opponents",
+                "n": 93.6
+              },
+              "b": {
+                "v": "90%",
+                "d": "26 of 41 opponents",
+                "n": 89.6
+              },
+              "bar": {
+                "a": 93.6,
+                "b": 89.6
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Same, last 5 fights",
+              "a": {
+                "v": "95%",
+                "d": "5 of last 5",
+                "n": 95.3
+              },
+              "b": {
+                "v": "95%",
+                "d": "5 of last 5",
+                "n": 94.6
+              },
+              "bar": {
+                "a": 95.3,
+                "b": 94.6
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Record vs winning-record opponents",
+              "a": {
+                "v": "12-3-0",
+                "d": "15 fights",
+                "n": null
+              },
+              "b": {
+                "v": "22-4-0",
+                "d": "26 fights",
+                "n": null
+              },
+              "bar": null
+            }
+          ]
+        },
+        {
+          "title": "Power and chin",
+          "chips": [],
+          "rows": [
+            {
+              "type": "pair",
+              "label": "KO/TKO rate",
+              "a": {
+                "v": "96%",
+                "d": "23 of 24 wins",
+                "n": 95.8
+              },
+              "b": {
+                "v": "68%",
+                "d": "25 of 37 wins",
+                "n": 67.6
+              },
+              "bar": {
+                "a": 95.8,
+                "b": 67.6
+              }
+            },
+            {
+              "type": "pair",
+              "label": "KO/TKO rate vs winning-record opponents",
+              "a": {
+                "v": "92%",
+                "d": "11 of 12 wins",
+                "n": 91.7
+              },
+              "b": {
+                "v": "50%",
+                "d": "11 of 22 wins",
+                "n": 50.0
+              },
+              "bar": {
+                "a": 91.7,
+                "b": 50.0
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Times stopped",
+              "a": {
+                "v": "3 of 27",
+                "d": "2 fights ago",
+                "n": null
+              },
+              "b": {
+                "v": "2 of 41",
+                "d": "0 fights ago",
+                "n": null
+              },
+              "bar": null
+            }
+          ]
+        },
+        {
+          "title": "Experience",
+          "chips": [],
+          "rows": [
+            {
+              "type": "pair",
+              "label": "Furthest round reached",
+              "a": {
+                "v": "Round 11",
+                "d": null,
+                "n": 11
+              },
+              "b": {
+                "v": "Round 12",
+                "d": null,
+                "n": 12
+              },
+              "bar": {
+                "a": 91.7,
+                "b": 100.0
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Fights into round 10 or later",
+              "a": {
+                "v": "4",
+                "d": null,
+                "n": 4
+              },
+              "b": {
+                "v": "16",
+                "d": null,
+                "n": 16
+              },
+              "bar": {
+                "a": 25.0,
+                "b": 100.0
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Fights into round 12",
+              "a": {
+                "v": "0",
+                "d": null,
+                "n": 0
+              },
+              "b": {
+                "v": "11",
+                "d": null,
+                "n": 11
+              },
+              "bar": {
+                "a": 0.0,
+                "b": 100.0
+              }
+            },
+            {
+              "type": "pair",
+              "label": "Fights going the distance",
+              "a": {
+                "v": "4%",
+                "d": "27 decided fights",
+                "n": 3.7
+              },
+              "b": {
+                "v": "34%",
+                "d": "41 decided fights",
+                "n": 34.1
+              },
+              "bar": {
+                "a": 3.7,
+                "b": 34.1
+              }
+            },
+            {
+              "type": "pair",
+              "label": "World title fights (WBA, WBC, IBF, WBO)",
+              "a": {
+                "v": "9",
+                "d": null,
+                "n": 9
+              },
+              "b": {
+                "v": "18",
+                "d": null,
+                "n": 18
+              },
+              "bar": {
+                "a": 50.0,
+                "b": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "title": "Style",
+          "chips": [],
+          "rows": [
+            {
+              "type": "pair",
+              "label": "Record vs southpaws",
+              "a": {
+                "v": "1-2-0",
+                "d": "13 opponents with known stance",
+                "n": null
+              },
+              "b": {
+                "v": "1-0-0",
+                "d": "28 opponents with known stance",
+                "n": null
+              },
+              "bar": null
+            },
+            {
+              "type": "pair",
+              "label": "Primary style",
+              "a": {
+                "v": "Boxer-Puncher",
+                "d": null,
+                "n": null,
+                "inferred": true
+              },
+              "b": {
+                "v": "Boxer-Puncher",
+                "d": null,
+                "n": null,
+                "inferred": true
+              },
+              "bar": null
+            },
+            {
+              "type": "pair",
+              "label": "Defensive system",
+              "a": {
+                "v": null,
+                "d": "not yet tagged",
+                "n": null
+              },
+              "b": {
+                "v": null,
+                "d": "not yet tagged",
+                "n": null
+              },
+              "bar": null
+            }
+          ]
+        }
+      ],
+      "pick": {
+        "text": "Daniel Dubois",
+        "fighter_id": 1411737330,
+        "picked_at": "2026-12-29T01:44:41",
+        "prob": 0.84,
+        "pushes": {
+          "activity": 0.07,
+          "age": 0.322,
+          "chin": -0.307,
+          "experience": 0.298,
+          "height": 0.021,
+          "ko_rate": 0.247,
+          "layoff": 0.078,
+          "opp_known": -0.044,
+          "opp_quality": -0.01,
+          "rating": 1.173,
+          "reach": 0.016,
+          "world_title": -0.191
+        }
+      },
+      "result": null
+    }
+  ],
+  "data_as_of": "2026-12-29",
+  "generated_at": "2026-12-29T01:52:45",
+  "sources": [
+    "Wikipedia (CC BY-SA 4.0)",
+    "Wikidata"
+  ],
+  "published_at": "2026-12-29T01:52:45"
+}
