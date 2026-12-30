@@ -17,7 +17,7 @@
       "main_event": true,
       "weight_class": "Bantamweight",
       "scheduled_rounds": 12,
-      "title": "IBF Bantamweight eliminator (No. 2 spot)",
+      "title": null,
       "blocked": false,
       "fighters": [
         {
@@ -4434,11 +4434,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-12-29",
-  "generated_at": "2026-12-29T01:11:52",
+  "data_as_of": "2026-12-30",
+  "generated_at": "2026-12-30T17:09:01",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-29T01:11:52"
+  "published_at": "2026-12-30T17:09:01"
 }
