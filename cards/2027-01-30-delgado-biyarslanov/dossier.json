@@ -10,7 +10,7 @@
     "broadcaster": "DAZN",
     "status": "final"
   },
-  "statement": "Gonzalez's unbeaten record (19-0-0) is on the line against Hernandez, who has already lost 1 time.",
+  "statement": "Gonzalez's unbeaten record (19-0-0) is on the line against Hernandez, who has already lost once.",
   "bouts": [
     {
       "order": 1,
@@ -1112,11 +1112,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-12-29",
-  "generated_at": "2026-12-29T01:44:34",
+  "data_as_of": "2026-12-31",
+  "generated_at": "2026-12-31T19:16:28",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-29T01:44:34"
+  "published_at": "2026-12-31T19:16:28"
 }

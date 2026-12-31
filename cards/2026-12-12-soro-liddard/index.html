@@ -279,6 +279,9 @@ main.wrap { padding-top: 24px; }
 .call-n { grid-column: 1 / -1; margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
 .call-r { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding-top: 12px; border-top: 1px solid var(--rule); }
 .call-r .res { font-family: var(--display); font-weight: 800; font-size: 1.3rem; text-transform: uppercase; }
+.vfix { display: block; margin-top: 2px; color: var(--muted); font-size: 10px; line-height: 1.35; letter-spacing: .04em; font-weight: 400; }
+.why .vfix { display: inline; margin: 0 0 0 .4em; }
+.pipbox + .vfix { margin-top: 10px; }
 .call .fix { flex-basis: 100%; grid-column: 1 / -1; color: var(--muted); font-size: 11px; line-height: 1.6; }
 .grade { font: 700 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; padding: 5px 10px; }
 .grade.hit { background: var(--gold); color: var(--canvas); }
@@ -683,7 +686,7 @@ main.wrap { padding-top: 24px; }
     <div class="vs">VS</div>
     <div class="fighter b">
       <div class="given mono">Moussa</div><p class="fname ">Gholam</p>
-<div class="alias">“King Khalifa”</div>      <div class="rec">20-1-0</div><div class="recbar" role="img" aria-label="12 wins by KO, 8 by decision, 0 draws, 1 losses">
+<div class="alias">“King Khalifa”</div>      <div class="rec">20-1-0</div><a class="vfix mono" href="#fix-2">Wrong: see our Dec 31, 2026 correction</a><div class="recbar" role="img" aria-label="12 wins by KO, 8 by decision, 0 draws, 1 losses">
   <i class="ko" style="width:57.1%"></i><i class="dec" style="width:38.1%"></i><i class="draw" style="width:0.0%"></i><i class="loss" style="width:4.8%"></i>
 </div>
 <div class="reclegend"><span><b>12</b> KO</span><span><b>8</b> dec</span><span><b>1</b> L</span></div>
@@ -693,7 +696,7 @@ main.wrap { padding-top: 24px; }
   <div class="call a">
     <span class="call-k mono">Our pick</span>
     <span class="call-v"><span class="lean">Padley</span><span class="conf"> · clear</span></span>
-<span class="call-t mono">Locked <time datetime="2026-11-28T21:36:31Z" title="28 Nov 2026, 21:36 UTC">28 Nov</time></span><ul class="why"><li class="pro">Padley has beaten better fighters</li><li class="pro">Padley has boxed more recently: 6 months ago, Gholam over 3 years ago</li><li class="con">Against: Gholam hits harder: 12 of 20 wins by knockout, Padley 6 of 19</li></ul><p class="call-n">Clear: a clear edge. In testing, picks like this were right about 3 times in 4.</p><div class="call-r"><span class="call-k mono">Result</span><span class="res">Moussa Gholam by TKO, round 5</span><span class="grade miss">Missed</span></div>  </div>
+<span class="call-t mono">Locked <time datetime="2026-11-28T21:36:31Z" title="28 Nov 2026, 21:36 UTC">28 Nov</time></span><ul class="why"><li class="pro">Padley has beaten better fighters</li><li class="pro">Padley has boxed more recently: in June 2026, Gholam in March 2023<a class="vfix mono" href="#fix-2">Wrong: see our Dec 31, 2026 correction</a></li><li class="con">Against: Gholam hits harder: 12 of 20 wins by knockout, Padley 6 of 19<a class="vfix mono" href="#fix-2">Wrong: see our Dec 31, 2026 correction</a></li></ul><span class="fix mono" id="fix-2">Correction, Dec 31, 2026: our list of Gholam&#39;s fights was missing his recent ones when this pick locked, so his record and the numbers built from it were wrong on this page. Going in he was 26-1 with 17 KOs, not 20-1 with 12. He had boxed as recently as Feb 28, 2026, a third-round win in Buenos Aires, not last in March 2023. The pick and its grade stand.</span><p class="call-n">Clear: a clear edge. In testing, picks like this were right about 3 times in 4.</p><div class="call-r"><span class="call-k mono">Result</span><span class="res">Moussa Gholam by TKO, round 5</span><span class="grade miss">Missed</span></div>  </div>
   <div class="fan" hidden data-key="2026-12-12-soro-liddard#2" data-lock="2026-12-12T00:00:00Z" data-a="1646139777" data-b="1607885978" data-an="Padley" data-bn="Gholam" data-ours="1646139777" data-result="1607885978">
     <span class="call-k mono">Your call</span>
     <div class="fan-btns" hidden><button type="button" data-f="1646139777">Padley</button><button type="button" data-f="1607885978">Gholam</button></div>
@@ -748,28 +751,28 @@ main.wrap { padding-top: 24px; }
       <div class="mid">
         <div class="label">Last boxed</div>
       </div>
-      <div class="val r"><b>2023-03-04</b></div>
+      <div class="val r"><b>2023-03-04</b><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
     <div class="row">
       <div class="val l"><b>6 months</b></div>
       <div class="mid">
         <div class="label">Time since last boxing match</div>
 <div class="axis" aria-hidden="true"><span class="half l" style="width:calc((50% - 8px) * 0.137)"><i></i></span><span class="half r" style="width:calc((50% - 8px) * 1.0)"><i></i></span></div>      </div>
-      <div class="val r"><b>over 3 years</b></div>
+      <div class="val r"><b>over 3 years</b><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
     <div class="row">
       <div class="val l"><b>2</b></div>
       <div class="mid">
         <div class="label">Fights in the last year</div>
 <div class="axis" aria-hidden="true"><span class="half l" style="width:calc((50% - 8px) * 1.0)"><i></i></span><span class="half r" style="width:calc((50% - 8px) * 0.0)"><i></i></span></div>      </div>
-      <div class="val r"><b>0</b></div>
+      <div class="val r"><b>0</b><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
     <div class="row">
       <div class="val l"><b>2.3</b></div>
       <div class="mid">
         <div class="label">Fights a year (last 3 years)</div>
 <div class="axis" aria-hidden="true"><span class="half l" style="width:calc((50% - 8px) * 1.0)"><i></i></span><span class="half r" style="width:calc((50% - 8px) * 0.0)"><i></i></span></div>      </div>
-      <div class="val r"><b>0.0</b></div>
+      <div class="val r"><b>0.0</b><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
     <div class="row">
       <div class="val l"><b>same</b></div>
@@ -781,7 +784,7 @@ main.wrap { padding-top: 24px; }
     <div class="row">
       <div class="val l"><div class="pipbox"><span class="pip l" title="Loss">L</span><span class="pip w ko" title="Win by stoppage">W</span><span class="pip w" title="Win">W</span><span class="pip w ko" title="Win by stoppage">W</span><span class="pip w" title="Win">W</span></div></div>
       <div class="mid"><div class="label">Last 5 fights</div></div>
-      <div class="val r"><div class="pipbox"><span class="pip w ko" title="Win by stoppage">W</span><span class="pip w ko" title="Win by stoppage">W</span><span class="pip w ko" title="Win by stoppage">W</span><span class="pip l" title="Loss">L</span><span class="pip w" title="Win">W</span></div></div>
+      <div class="val r"><div class="pipbox"><span class="pip w ko" title="Win by stoppage">W</span><span class="pip w ko" title="Win by stoppage">W</span><span class="pip w ko" title="Win by stoppage">W</span><span class="pip l" title="Loss">L</span><span class="pip w" title="Win">W</span></div><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
   </div>
   <div class="round">
@@ -798,7 +801,7 @@ main.wrap { padding-top: 24px; }
       <div class="mid">
         <div class="label">Record vs opponents with winning records</div>
       </div>
-      <div class="val r"><b>2-0-0</b><small>2 fights</small></div>
+      <div class="val r"><b>2-0-0</b><small>2 fights</small><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
   </div>
   <div class="round">
@@ -815,7 +818,7 @@ main.wrap { padding-top: 24px; }
       <div class="mid">
         <div class="label">Wins by knockout</div>
 <div class="axis" aria-hidden="true"><span class="half l" style="width:calc((50% - 8px) * 0.316)"><i></i></span><span class="half r" style="width:calc((50% - 8px) * 0.6)"><i></i></span></div>      </div>
-      <div class="val r"><b>60%</b><small>12 of 20 wins</small></div>
+      <div class="val r"><b>60%</b><small>12 of 20 wins</small><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
     <div class="row">
       <div class="val l"><b>0%</b><small>0 of 3 wins</small></div>
@@ -829,7 +832,7 @@ main.wrap { padding-top: 24px; }
       <div class="mid">
         <div class="label">Times stopped</div>
       </div>
-      <div class="val r"><b>0 of 21</b><small>never stopped</small></div>
+      <div class="val r"><b>0 of 21</b><small>never stopped</small><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
   </div>
   <div class="round">
@@ -853,7 +856,7 @@ main.wrap { padding-top: 24px; }
       <div class="mid">
         <div class="label">Fights that reached round 10</div>
 <div class="axis" aria-hidden="true"><span class="half l" style="width:calc((50% - 8px) * 1.0)"><i></i></span><span class="half r" style="width:calc((50% - 8px) * 0.75)"><i></i></span></div>      </div>
-      <div class="val r"><b>3</b></div>
+      <div class="val r"><b>3</b><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
     <div class="row">
       <div class="val l"><b>1</b></div>
@@ -867,7 +870,7 @@ main.wrap { padding-top: 24px; }
       <div class="mid">
         <div class="label">Fights that went to the judges</div>
 <div class="axis" aria-hidden="true"><span class="half l" style="width:calc((50% - 8px) * 0.65)"><i></i></span><span class="half r" style="width:calc((50% - 8px) * 0.429)"><i></i></span></div>      </div>
-      <div class="val r"><b>43%</b><small>21 decided fights</small></div>
+      <div class="val r"><b>43%</b><small>21 decided fights</small><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
     <div class="row">
       <div class="val l"><b>1</b></div>
@@ -891,7 +894,7 @@ main.wrap { padding-top: 24px; }
       <div class="mid">
         <div class="label">Record vs southpaws (left-handers)</div>
       </div>
-      <div class="val r"><b>0-0-0</b><small>2 opponents with known stance</small></div>
+      <div class="val r"><b>0-0-0</b><small>2 opponents with known stance</small><a class="vfix mono" href="#fix-2">Wrong: see our correction</a></div>
     </div>
     <div class="row">
       <div class="val l"><b>Boxer</b><i class="inferred" title="AI-inferred from stats and public records, not yet reviewed">AI</i></div>
