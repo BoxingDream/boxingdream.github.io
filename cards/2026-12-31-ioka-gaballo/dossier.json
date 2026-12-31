@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "published",
+  "status": "settled",
   "card": {
     "slug": "2026-12-31-ioka-gaballo",
     "title": "Ioka vs Gaballo",
@@ -558,7 +558,10 @@
           "reach": -0.03
         }
       },
-      "result": null
+      "result": {
+        "text": "Reymart Gaballo by TKO, round 1",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 2,
@@ -1065,7 +1068,10 @@
         "picked_at": "2026-12-29T01:11:49",
         "basis": "coin_flip"
       },
-      "result": null
+      "result": {
+        "text": "Daiya Kira by TKO, round 9",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 3,
@@ -1515,7 +1521,10 @@
         "picked_at": "2026-12-29T01:11:49",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Yuga Ozaki by KO, round 4",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 4,
@@ -2061,7 +2070,10 @@
           "reach": -0.003
         }
       },
-      "result": null
+      "result": {
+        "text": "Masataka Taniguchi by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 5,
@@ -2511,7 +2523,10 @@
         "picked_at": "2026-12-29T01:11:49",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Kantaro Juri by split decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 6,
@@ -3018,7 +3033,10 @@
         "picked_at": "2026-12-29T01:11:49",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Draw (decision)",
+        "verdict": "draw"
+      }
     },
     {
       "order": 7,
@@ -3468,7 +3486,10 @@
         "picked_at": "2026-12-29T01:11:49",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Kenshin Yura by TKO, round 2",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 8,
@@ -3918,7 +3939,10 @@
         "picked_at": "2026-12-29T01:11:49",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Akane Fujiwara by unanimous decision",
+        "verdict": "recorded"
+      }
     },
     {
       "order": 9,
@@ -4431,7 +4455,10 @@
         "picked_at": "2026-12-29T01:11:49",
         "basis": "record"
       },
-      "result": null
+      "result": {
+        "text": "Daigo Higa by corner retirement, round 3",
+        "verdict": "recorded"
+      }
     }
   ],
   "data_as_of": "2026-12-30",
