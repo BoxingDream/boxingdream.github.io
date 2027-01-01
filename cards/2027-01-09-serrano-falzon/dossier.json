@@ -9,7 +9,13 @@
     "location": "San Juan, Puerto Rico",
     "broadcaster": "DAZN",
     "promoter": "Most Valuable Promotions",
-    "status": "final"
+    "status": "final",
+    "preview": [
+      "Amanda Serrano boxes for the last time on Saturday, January 9, at the Coliseo de Puerto Rico in San Juan. Her promoter calls the night The Last Walk, and she retires after it.",
+      "She puts her WBA and WBO featherweight titles on the line against Skye Falzon of Australia. The card is live on DAZN.",
+      "On paper the gap is wide. Serrano is 50-4-1 with 32 knockouts. Falzon is 12-2 with seven knockouts. But a farewell fight in front of a home crowd brings its own pressure, and the fighter across the ring has nothing to defend.",
+      "One thing to know about our pick: we have little to go on with Falzon. Only one of her 14 pro fights is in the fight records we work from, so this pick rests on less than usual. Like every pick on BoxingDream, it is locked before the opening bell, shown with its lock time and graded in public after the fight. Misses stay on the record."
+    ]
   },
   "statement": "Collazo's unbeaten record (15-0-0) is on the line against Canoy, who has already lost 5 times.",
   "bouts": [
@@ -1568,11 +1574,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-12-29",
-  "generated_at": "2026-12-29T17:28:31",
+  "data_as_of": "2027-01-01",
+  "generated_at": "2027-01-01T14:50:46",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-29T17:28:31"
+  "published_at": "2027-01-01T14:50:46"
 }
