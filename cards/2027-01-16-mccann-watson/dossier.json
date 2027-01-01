@@ -47,13 +47,13 @@
           "short": "Watson",
           "alias": null,
           "nationality": "England",
-          "record": "10-4-0",
+          "record": "10-3-0",
           "record_bar": {
             "ko": 1,
             "dec": 9,
             "draw": 0,
-            "loss": 4,
-            "total": 14
+            "loss": 3,
+            "total": 13
           },
           "photo": null,
           "initials": "CW"
@@ -196,13 +196,13 @@
                 "n": 3.73
               },
               "b": {
-                "v": "2.3",
+                "v": "2.0",
                 "d": null,
-                "n": 2.33
+                "n": 2.0
               },
               "bar": {
                 "a": 100.0,
-                "b": 62.5
+                "b": 53.6
               }
             },
             {
@@ -290,7 +290,7 @@
               },
               "b": {
                 "v": null,
-                "d": "records known for only 1 of 14 opponents",
+                "d": "records known for only 1 of 13 opponents",
                 "n": null
               },
               "bar": null
@@ -373,7 +373,7 @@
                 "n": null
               },
               "b": {
-                "v": "0 of 14",
+                "v": "0 of 13",
                 "d": "never stopped",
                 "n": null
               },
@@ -448,13 +448,13 @@
                 "n": 80.0
               },
               "b": {
-                "v": "86%",
-                "d": "14 decided fights",
-                "n": 85.7
+                "v": "85%",
+                "d": "13 decided fights",
+                "n": 84.6
               },
               "bar": {
                 "a": 80.0,
-                "b": 85.7
+                "b": 84.6
               }
             },
             {
@@ -2068,11 +2068,11 @@
       "result": null
     }
   ],
-  "data_as_of": "2026-12-29",
-  "generated_at": "2026-12-29T17:47:13",
+  "data_as_of": "2027-01-01",
+  "generated_at": "2027-01-01T14:26:46",
   "sources": [
     "Wikipedia (CC BY-SA 4.0)",
     "Wikidata"
   ],
-  "published_at": "2026-12-29T17:47:13"
+  "published_at": "2027-01-01T14:26:46"
 }
